@@ -2,7 +2,7 @@
 
 Especia code is written in [snake case](https://en.wikipedia.org/wiki/Snake_case) where all variable names, functions names, and class names are typed in lower case letters. Compound names are separated by an underscore character. Names of global constants are typed in all caps (screaming snake case).
 
-The code layout is largely adopted from the default [CLion](https://www.jetbrains.com/clion/) schemes. If you use the CLion, you may want to import the coding scheme below.  
+The coding style is based on the default [CLion](https://www.jetbrains.com/clion/) scheme:  
 
 ````````
 <code_scheme name="Especia">
