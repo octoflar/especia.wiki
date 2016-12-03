@@ -9,14 +9,14 @@ To build and test the Especia software `cd` into the project root directory and 
     cmake ..
     make check
 
-If the last lines printed to the console look like
+Your build runs fine, if the last lines printed to the console read
 
     [100%] The check is passed, if the next two lines issue the number 1.
     1
     1
     [100%] Built target check
 
-your build runs fine. The `make check` command produces the file `check.html`. Yo may want to compare it with the reference file `resources/synth.html`. Small differences in numerics are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
+The `make check` command produces the file `check.html`. Yo may want to compare it with the reference file `resources/synth.html`. Small differences in numerics are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
 
 Especia uses the [Linear Algebra Package](http://www.netlib.org/lapack/), which may already be pre-installed on your system as a shared or static library or a framework. CMake will detect it automatically. Consult your system documentation how to install and use the linear algebra library, if CMake does not detect it.
 
