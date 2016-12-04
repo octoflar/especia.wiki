@@ -34,16 +34,6 @@ Doppler profiles in a **many-multiplets analysis** to infer the variation of the
 7. relativistic correction coefficient
 8. Δα/α  (1.0E-05)
 
-## Interstellar lines
-
-Doppler profiles for **interstellar lines** are described by five parameters:
-
-1. laboratory wavelength (Å)
-2. oscillator strength
-3. radial velocity (km s-1)
-4. line broadening velocity (km s-1)
-5. decadic logarithm of the particle column number density (cm-2)
-
 
 # Example
 
