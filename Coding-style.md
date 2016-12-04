@@ -1,6 +1,6 @@
 # Coding style
 
-Especia code is written in [snake case](https://en.wikipedia.org/wiki/Snake_case) where all variable names, functions names, and class names are typed in lower case letters. Compound names are separated by an underscore character. Names of global constants are typed in all caps (screaming snake case).
+Especia code is written in [snake case](https://en.wikipedia.org/wiki/Snake_case) where all variable names, functions names, and class names are typed in lower case letters. Compound names are separated by an underscore character.
 
 The coding style is based on the default [CLion](https://www.jetbrains.com/clion/) scheme:  
 
