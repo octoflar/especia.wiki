@@ -49,9 +49,7 @@ The `<random>` header provides the [Mersenne twister](https://en.wikipedia.org/w
 
 ## Q: Why is Especia written in C++?
 
-When I started developing Especia C++ was the only programming language I knew. Today I would probably go for modern Fortran because of its powerful vector and matrix facilities. But I still like C++ and think it is a good choice.
-
-Java or Python have appealing advantages and might be good choices, too. But I expect better performance and less memory consumption of modern Fortran and C++ codes.
+When I started developing Especia C++ was the only programming language I knew. Today I would probably go for modern Fortran because of its powerful vector and matrix facilities. But I like C++ and think it is a good choice, too.
 
 ## Q: Why is this software named *Especia*?
 
