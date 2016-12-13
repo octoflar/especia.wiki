@@ -7,7 +7,7 @@ Spectroscopic data for Especia are expected to be in a variant of character-sepa
 3. Spectral flux uncertainty (same arbitrary unit) - *optional*
 4. Mask (0 = bad) - *optional*
 
-Lines starting with a hash mark `#` are interpreted as comments, but inline comments are not permitted. Empty lines are ignored. The expected character set is US-ASCII.
+Lines beginning with a hash mark `#` are interpreted as comments. Inline comments (comments not beginning at the beginning of a line) are not permitted. Empty lines are ignored. The character set is US-ASCII.
 
 # Example
 
