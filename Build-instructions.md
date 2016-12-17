@@ -9,7 +9,7 @@ To build and test the Especia software `cd` into the project root directory and 
     cmake ..
     make check
 
-Your build runs fine, if the last lines printed to the console read:
+Your build runs fine, if the lines printed to the console read like:
 
     [100%] The check is passed, if the next two lines issue the number 1.
     1
