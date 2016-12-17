@@ -16,7 +16,7 @@ Your build runs fine, if the lines printed to the console read like:
     1
     [100%] Built target check
 
-The `make check` command produces the file `check.html`. Yo may want to compare it with the reference file `resources/synth.html`. Small differences in numerics are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
+The `make check` command produces the file `checkd.html`. You may want to compare it with the reference file `resources/synth.html`. Small differences in numbers are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
 
 On Mac OS you might want to create an [Xcode](https://developer.apple.com/xcode/) project. To create the Xcode project `cd` into the Especia root directory and type: 
 
