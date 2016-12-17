@@ -1,9 +1,5 @@
 # Frequently asked questions
 
-## Q: Do you know other spectroscopic data analysis software?
-
-Yes, I do. I know some by name and used two of them myself. Google it! I gratefully acknowledge the effort these projects put into their software.
-
 ## Q: How do I acknowledge the use of this software?
 
 To acknowledge the use of Especia, please cite:
