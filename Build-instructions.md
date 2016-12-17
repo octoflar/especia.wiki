@@ -1,6 +1,6 @@
 # Building and installing
 
-Building this software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/w/index.php?title=C%2B%2B11&oldid=749436298). In particular, the `<cmath>` header must declare the error function `std::erf`.
+Building this software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/w/index.php?title=C%2B%2B11&oldid=749436298).
 
 To build and test the Especia software `cd` into the project root directory and type:
 
