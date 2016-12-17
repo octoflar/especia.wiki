@@ -31,7 +31,7 @@ Besides the actual results, Especia result files include all information necessa
 
 This redundancy is inspired by the idea of *reversible computation*. Any computer algorithm `A` that maps `m` bits of input plus `n` spare bits (all zero) to `m + n` bits of output (the first `m` bits containing a copy of the non-zero input and the last `n` bits containing the actual result) is reversible. Constructing the reverse algorithm `R` merely involves zeroing the `n` result bits. Note that the reverse algorithm is not reversible!
 
-Simply put, Especia is a reversible computer algorithm to proactively enable traceability of code, spectroscopic data, model defintions, and results.
+Especia is a reversible computer algorithm to proactively enable traceability of code, spectroscopic data, model defintions, and results.
 
 ## Q: Why does Especia have only few lines of code?
 
