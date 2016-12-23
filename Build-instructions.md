@@ -11,7 +11,7 @@ To build and test the Especia software `cd` into the project root directory and 
 
 Your build runs fine, if the lines printed to the console read like:
 
-    [100%] The check is passed, if the next two lines issue the number 1.
+    [100%] The check is passed, if the next line(s) issue the number 1.
     1
     1
     [100%] Built target check
