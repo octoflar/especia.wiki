@@ -33,12 +33,6 @@ This redundancy is inspired by the idea of *reversible computation*. Any compute
 
 Especia is a reversible computer algorithm to proactively enable traceability of code, spectroscopic data, model defintions, and results.
 
-## Q: Why does Especia have only few lines of code?
-
-Especia started with less than 3000 physical lines of source code in total. It does not need more. The standard template library already provides useful data container classes and algorithms. Input and output data formats are reduced to the essential and do not require much code for reading and writing. Quite a few lines of code are saved by using the linear algebra routines provided by the [LAPACK](http://www.netlib.org/lapack/) project. 
-
-In addition, Especia does it without convenience code. For instance, command line arguments and formal correctness of spectroscopic data and model definition files are not checked. 
-
 ## Q: Why does Especia include its own Mersenne twister?
 
 The `<random>` header provides the [Mersenne twister](https://en.wikipedia.org/wiki/Mersenne_Twister) algorithm since C++11. When I started developing the code in 2000, this algorithm was not included with the norm.
