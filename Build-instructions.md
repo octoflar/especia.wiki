@@ -17,8 +17,8 @@ Test project especia/cmake-build-release
 1/3 Test #3: stisx ............................   Passed   38.42 sec
     Start 2: stisv
 2/3 Test #2: stisv ............................   Passed   19.89 sec
-    Start 1: synth
-3/3 Test #1: synth ............................   Passed    1.35 sec
+    Start 1: uvesd
+3/3 Test #1: uvesd ............................   Passed    1.35 sec
 
 100% tests passed, 0 tests failed out of 3
 
