@@ -4,8 +4,8 @@ Building this software requires [CMake](https://cmake.org) and a compiler that i
 
 To build and test the Especia software `cd` into the project root directory and type:
 
-    mkdir cmake-build
-    cd cmake-build
+    mkdir cmake-build-release
+    cd cmake-build-release
     cmake -DCMAKE_BUILD_TYPE=Release ..
     make all test
 
@@ -13,7 +13,7 @@ Your build runs fine, if the lines printed to the console read like:
 
 ``````
 Running tests...
-Test project especia/cmake-build
+Test project especia/cmake-build-release
     Start 3: stisx
 1/3 Test #3: stisx ............................   Passed   38.42 sec
     Start 2: stisv
