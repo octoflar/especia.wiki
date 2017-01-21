@@ -6,7 +6,7 @@ To build and test the Especia software `cd` into the project root directory and 
 
     mkdir cmake-build
     cd cmake-build
-    cmake ..
+    cmake -DCMAKE_BUILD_TYPE=Release ..
     make all test
 
 Your build runs fine, if the lines printed to the console read like:
