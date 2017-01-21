@@ -13,7 +13,7 @@ Your build runs fine, if the lines printed to the console read like:
 
 ``````
 Running tests...
-Test project
+Test project especia/cmake-build
     Start 3: stisx
 1/3 Test #3: stisx ............................   Passed   38.42 sec
     Start 2: stisv
