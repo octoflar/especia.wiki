@@ -24,7 +24,7 @@ Your build runs fine, if the lines printed to the console read like:
 
     Total Test time (real) =  68.16 sec
 
-The `make test` command produces several HTML result files. You may want to compare them with the reference result files in the `resources` directory. Small differences in numbers are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
+The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` directory. Small differences in numbers are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
 
 On Mac OS you might want to create an [Xcode](https://developer.apple.com/xcode/) project. To create the Xcode project `cd` into the Especia root directory and type: 
 
