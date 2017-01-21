@@ -7,7 +7,7 @@ To build and test the Especia software `cd` into the project root directory and 
     mkdir cmake-build
     cd cmake-build
     cmake ..
-    make check
+    make all test
 
 Your build runs fine, if the lines printed to the console read like:
 
@@ -16,7 +16,7 @@ Your build runs fine, if the lines printed to the console read like:
     1
     [100%] Built target check
 
-The `make check` command produces the file `checkd.html`. You may want to compare it with the reference file `resources/synth.html`. Small differences in numbers are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
+The `make test` command produces HTML result files. You may want to compare them with the reference result files in the `resources` directory. Small differences in numbers are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
 
 On Mac OS you might want to create an [Xcode](https://developer.apple.com/xcode/) project. To create the Xcode project `cd` into the Especia root directory and type: 
 
