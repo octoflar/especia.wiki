@@ -11,18 +11,20 @@ To build and test the Especia software `cd` into the project root directory and 
 
 Your build runs fine, if the lines printed to the console read like:
 
-    Running tests...
-    Test project
-        Start 3: stisx
-    1/3 Test #3: stisx ............................   Passed   42.98 sec
-        Start 2: stisv
-    2/3 Test #2: stisv ............................   Passed   23.10 sec
-        Start 1: synth
-    3/3 Test #1: synth ............................   Passed    2.08 sec
+``````
+Running tests...
+Test project
+    Start 3: stisx
+1/3 Test #3: stisx ............................   Passed   38.42 sec
+    Start 2: stisv
+2/3 Test #2: stisv ............................   Passed   19.89 sec
+    Start 1: synth
+3/3 Test #1: synth ............................   Passed    1.35 sec
 
-    100% tests passed, 0 tests failed out of 3
+100% tests passed, 0 tests failed out of 3
 
-    Total Test time (real) =  68.16 sec
+Total Test time (real) =  59.66 sec
+``````
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` directory. Small differences in numbers are normal, however.
 
