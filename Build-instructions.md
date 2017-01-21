@@ -11,10 +11,18 @@ To build and test the Especia software `cd` into the project root directory and 
 
 Your build runs fine, if the lines printed to the console read like:
 
-    [100%] The check is passed, if the next line(s) issue the number 1.
-    1
-    1
-    [100%] Built target check
+    Running tests...
+    Test project
+        Start 3: stisx
+    1/3 Test #3: stisx ............................   Passed   42.98 sec
+        Start 2: stisv
+    2/3 Test #2: stisv ............................   Passed   23.10 sec
+        Start 1: synth
+    3/3 Test #1: synth ............................   Passed    2.08 sec
+
+    100% tests passed, 0 tests failed out of 3
+
+    Total Test time (real) =  68.16 sec
 
 The `make test` command produces HTML result files. You may want to compare them with the reference result files in the `resources` directory. Small differences in numbers are normal, however. To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
 
