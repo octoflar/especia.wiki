@@ -13,18 +13,18 @@ Your build runs fine, if the lines printed to the console read like:
 
 ``````
 Test project especia/cmake-build-release
-    Start 4: virt
-1/4 Test #4: virt .............................   Passed    1.25 sec
-    Start 1: stiv
-2/4 Test #1: stiv .............................   Passed   18.35 sec
-    Start 2: stix
-3/4 Test #2: stix .............................   Passed   34.62 sec
-    Start 3: uves
-4/4 Test #3: uves .............................   Passed  562.38 sec
+    Start 1: virtual-especid
+1/4 Test #1: virtual-especid ..................   Passed    1.24 sec
+    Start 2: stis-especiv
+2/4 Test #2: stis-especiv .....................   Passed   18.35 sec
+    Start 3: stis-especix
+3/4 Test #3: stis-especix .....................   Passed   34.71 sec
+    Start 4: uves-especia
+4/4 Test #4: uves-especia .....................   Passed  584.12 sec
 
 100% tests passed, 0 tests failed out of 4
 
-Total Test time (real) = 616.60 sec
+Total Test time (real) = 638.43 sec
 ``````
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` directory. Small differences in numbers are normal, however.
