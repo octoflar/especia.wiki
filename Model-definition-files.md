@@ -187,7 +187,7 @@ Second section.
 {
 % section 2
 % id            source                  begin       end         polynomials
-  C_I_1656      /data/virtual1657.da    3562.00     3567.00     3
+  C_I_1656      /data/virtual1657.dat   3562.00     3567.00     3
 %
 % spectral resolution (1E+3)
 % initial       min         max         optimize    reference
