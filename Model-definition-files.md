@@ -32,7 +32,7 @@ Doppler profiles in a **many-multiplets analysis** to infer the variation of the
 5. line broadening velocity (km s-1)
 6. decadic logarithm of the particle column number density (cm-2)
 7. relativistic correction coefficient
-8. Δα/α  (1.0E-05)
+8. variation of the fine-structure constant Δα/α (1E-6)
 
 
 # Example
@@ -57,7 +57,7 @@ A model definition block specifies a single region of spectral data, here termed
 {
 % section 1
 % id            source                  begin       end         polynomials
-  C_I_1560      /data/synth1561.dat     3355.00     3359.00     3
+  C_I_1560      /data/virtual1561.dat   3355.00     3359.00     3
 %
 ````````
 
@@ -65,9 +65,9 @@ Average spectral resolution (R = λ/∆λ) of the instrument within the section.
 
 
 ````````
-% spectral resolution
+% spectral resolution (1E+3)
 % initial       min         max         optimize    reference
-  49000         40000       60000       0
+  50            40          60          0
 %
 ````````
 
@@ -187,9 +187,9 @@ Second section.
 {
 % section 2
 % id            source                  begin       end         polynomials
-  C_I_1656      /data/synth1657.dat     3562.00     3567.00     3
+  C_I_1656      /data/virtual1657.da    3562.00     3567.00     3
 %
-% spectral resolution
+% spectral resolution (1E+3)
 % initial       min         max         optimize    reference
   0             0           0           0           C_I_1560
 %
