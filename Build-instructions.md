@@ -13,14 +13,14 @@ Your build runs fine, if the lines printed to the console read like:
 
 ``````
 Test project especia/cmake-build-release
-    Start 1: virtual-especid
-1/4 Test #1: virtual-especid ..................   Passed    1.10 sec
-    Start 2: stis-especiv
-2/4 Test #2: stis-especiv .....................   Passed   37.46 sec
-    Start 3: stis-especix
-3/4 Test #3: stis-especix .....................   Passed   84.28 sec
-    Start 4: uves-especia
-4/4 Test #4: uves-especia .....................   Passed  858.55 sec
+    Start 1: especid_test
+1/4 Test #1: especid_test .....................   Passed    1.10 sec
+    Start 2: especiv_test
+2/4 Test #2: especiv_test .....................   Passed   37.46 sec
+    Start 3: especix_test
+3/4 Test #3: especix_test .....................   Passed   84.28 sec
+    Start 4: especia_test
+4/4 Test #4: especia_test .....................   Passed  858.55 sec
 
 100% tests passed, 0 tests failed out of 4
 
