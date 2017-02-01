@@ -2,7 +2,7 @@
 
 Spectroscopic data are modelled as a superposition of certain basis profile functions, which is convoluted with the instrumental line spread function, and multiplied with a smooth background continuum modelled by a linear combination of Legendre basis polynomials.
 
-Especia offers three different parameterisations (flavours) to model an absorption line: the Voigt profile function, the Doppler profile function, and a Doppler profile function parameterised to infer a tenable variation of the fine-structure constant. All basis profile functions used in a model must be of the same flavour.
+Especia offers three different parameterisations (termed *flavours*) to model an absorption line: the Voigt profile function, the Doppler profile function, and a Doppler profile function parameterised to infer a tenable variation of the fine-structure constant. *All basis profile functions used in a model must be of the same flavour.*
 
 ## Voigt profiles
 
@@ -51,7 +51,7 @@ Especia model definition files are text files using the US-ASCII character set. 
 
 In fact, any text not typed in a `{ model definition block }` is ignored. You may type anything you want outside a model definition block, except curly braces `{` and `}`.
 
-A model definition block applies to certain spectroscopic data, here termed section. A model definition file may contain several model definition blocks. Each model definition block begins with an opening curly brace `{` and ends with a closing curly brace `}`.
+A model definition block applies to certain spectroscopic data (termed *section*). A model definition file may contain several model definition blocks. Each model definition block begins with an opening curly brace `{` and ends with a closing curly brace `}`.
 
 The first significant line in a block consists of five entries separated by space ` ` characters:
 
@@ -115,7 +115,7 @@ The reference to a different profile function parameter block adopts the values 
 
 ````````
 
-Further profile function parameters blocks are specified in the same manner. Some make references to the first profile function parameter block.
+Further profile function parameters blocks are specified in the same manner. Some make references to the first profile function parameter block. *Profile function identifiers must be unique.*
 
 ````````
   C_I_3P1-3D2_1 % C I*
@@ -208,7 +208,7 @@ Further profile function parameters blocks are specified in the same manner. Som
 }
 ````````
 
-The first model definition block is closed with a curly brace `}`. A second model definition block is opened `{`. The spectral resolution and profile function parameter blocks make references to corresponding parameters defined in the first model definition block.
+The first model definition block is closed with a curly brace `}`. A second model definition block is opened `{`. The spectral resolution and profile function parameter blocks make references to corresponding parameters defined in the first model definition block. *Model definition block identifiers must be unique.*
 
 ````````
 {
