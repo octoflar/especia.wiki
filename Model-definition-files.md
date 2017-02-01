@@ -41,7 +41,7 @@ The Doppler profile function to infer a tenable variation of the fine-structure 
 
 # Example
 
-Especia model definition files are text files using the US-ASCII character set. The example data file starts with a comment on what the data is and where it comes from. The comment mark is the percent `%` character. All characters from the comment mark `%` to the end of the line are ignored by Especia. Empty lines are ignored, too. 
+Especia model definition files are text files using the US-ASCII character set. This example data file starts with a comment on what the data is and where it comes from. The comment mark is the percent `%` character. All characters from the comment mark `%` to the end of the line are ignored by Especia. Empty lines are ignored, too. 
 
 ````````
 % Example model definition file
@@ -49,7 +49,7 @@ Especia model definition files are text files using the US-ASCII character set. 
 %
 ````````
 
-In fact, any text not typed in a `{ model definition block }` is ignored. You may type anything you want outside a model definition block, except curly braces `{`and `}`.
+In fact, any text not typed in a `{ model definition block }` is ignored. You may type anything you want outside a model definition block, except curly braces `{` and `}`.
 
 A model definition block applies to certain spectroscopic data, here termed section. A model definition file may contain several model definition blocks. Each model definition block begins with an opening curly brace `{` and ends with a closing curly brace `}`.
 
@@ -77,7 +77,7 @@ The second significant line in a block specifies the spectral resolution (R = λ
 4. integer value to switch the optimisation of this parameter on (1 = on, 0 = off, missing = off)
 5. the identifier of a different model definition block (optional)
 
-The reference to a different model definition block adopts the values from entries 1 - 4 defined in the referred block to the spectral resolution of the referring block. In this case, the values specified at entries 1 - 4 in the referring block are ignored.    
+The reference to a different model definition block adopts the values from entries 1 - 4 defined in the referred block to the spectral resolution of the referring block. The values specified at entries 1 - 4 in the referring block are ignored.    
 
 ````````
 % spectral resolution (1E+3)
@@ -86,7 +86,19 @@ The reference to a different model definition block adopts the values from entri
 %
 ````````
 
-The subsequent lines specify the profile function parameters. Here Doppler profiles are used. 
+The subsequent lines specify the profile function parameters. Here Doppler profile functions are used. Each profile function is specified by an individual parameter block. Each parameter block starts with a single text line that specifies an alphanumeric identifier of the profile function.
+
+In this example, the identifier denotes a certain fine-structure transition in the electronic state of neutral carbon (spectroscopic notation).
+
+The remaining text lines in the profile function parameter block specify the profile function parameters. There is one line of text for each profile function parameter. In this example, there are six lines of text. Each line of text consists of five entries separated by space ` ` characters:
+
+1. initial parameter value
+2. minimum parameter value (only used, if optimisation is switched on)
+3. maximum parameter value (only used, if optimisation is switched on)
+4. integer value to switch the optimisation of this parameter on (1 = on, 0 = off, missing = off)
+5. the identifier of a different profile function definition block (optional)
+
+The reference to a different profile function parameter block adopts the values from entries 1 - 4 defined in the referred block to the corresponding parameter of the referring block. The values specified at entries 1 - 4 in the referring block are ignored. A profile function parameter block may refer to a profile function parameter block defined in a different model definition block (or section). A profile function parameter block may exhibit comments, starting with a `%`character.
 
 ````````
 % absorption lines
@@ -94,12 +106,12 @@ The subsequent lines specify the profile function parameters. Here Doppler profi
 % initial       min         max         optimize    reference
 
   C_I_3P0-3D1_1 % C I
-  1560.3092     0           0           0
-  0.0719        0           0           0
-  1.1508        1.150       1.152       1
-  0             -10.0       0.0         0
-  0             0.0         10.0        1
-  12.0          11.0        14.0        1
+  1560.3092     0           0           0   % 1. wavelength (A)
+  0.0719        0           0           0   % 2. oscillator strength
+  1.1508        1.150       1.152       1   % 3. cosmological redshift
+  0             -10.0       0.0         0   % 4. radial velocity (km s-1)
+  0             0.0         10.0        1   % 5. line broadening velocity (km s-1)
+  12.0          11.0        14.0        1   % 6. decadic logarithm of the particle column density (cm-2)
 
 ````````
 
