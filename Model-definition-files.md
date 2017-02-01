@@ -1,29 +1,33 @@
-# Models
+# Modelling
 
-Spectrum model definition files for Especia are expected to be in a custom text format using the US-ASCII character set.
+Spectroscopic data are modelled as a superposition of certain basis profile functions, which is convoluted with the instrumental line spread function, and multiplied with a smooth background continuum modelled by a linear combination of Legendre basis polynomials.
 
-## Extragalactic lines
+Especia offers three different parameterisations (flavours) to model an absorption line: the Voigt profile function, the Doppler profile function, and a Doppler profile function parameterised to infer a tenable variation of the fine-structure constant. All basis profile functions used in a model must be of the same flavour.
 
-**Voigt profiles** are described by seven parameters:
+## Voigt profiles
+
+Voigt profile functions are required to model extragalactic and interstellar absorption lines (H I, He I, He II) that exhibit Lorentzian damping wings. The Voigt profile function is defined by seven parameters:
 
 1. laboratory wavelength (Å)
 2. oscillator strength
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of the particle column number density (cm-2)
+6. decadic logarithm of the particle (atom or ion) column number density (cm-2)
 7. damping constant (s-1)
 
-**Doppler profiles** are described by six parameters, since the damping constant is not relevant:
+## Doppler profiles
+
+The Doppler profile function can be used to model extragalactic and interstellar metal absorption lines. Because Lorentzian broadening is negligible, the damping constant is not relevant. A Doppler profile function is defined by six parameters:
 
 1. laboratory wavelength (Å)
 2. oscillator strength
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of the particle column number density (cm-2)
+6. decadic logarithm of the particle (atom or ion) column number density (cm-2)
 
-Doppler profiles in a **many-multiplets analysis** to infer the variation of the fine-structure constant α are described by eight parameters:
+The Doppler profile function to infer a tenable variation of the fine-structure constant α in a many-multiplet analysis is defined by eight parameters. The seventh parameter is the sensitivity of the line position with respect to the variation Δα/α which constitutes the eighth parameter: 
 
 1. laboratory wavelength (Å)
 2. oscillator strength
@@ -37,7 +41,7 @@ Doppler profiles in a **many-multiplets analysis** to infer the variation of the
 
 # Example
 
-The example data file starts with a comment on what the data is and where it comes from. The comment mark is the percent `%` character. Everything after the comment mark `%` until the end of the line is ignored. Empty lines are ignored, too. In fact, any text not within a `{section definition block}` is ignored.
+Especia model definition files are text files using the US-ASCII character set. The example data file starts with a comment on what the data is and where it comes from. The comment mark is the percent `%` character. All characters from the comment mark `%` to the end of the line are ignored by Especia. Empty lines are ignored, too. 
 
 ````````
 % Example model definition file
@@ -45,13 +49,17 @@ The example data file starts with a comment on what the data is and where it com
 %
 ````````
 
-A model definition block specifies a single region of spectral data, here termed section. A definition model block begins with a left curly brace `{` and ends with a right curly brace `}`. In this example, the block starts with a mnemonic for the section header. The section header consists of a single line of five entries separated by space ` `.
+In fact, any text not typed in a `{ model definition block }` is ignored. You may type anything you want outside a model definition block, except curly braces `{`and `}`.
+
+A model definition block applies to certain spectroscopic data, here termed section. A model definition file may contain several model definition blocks. Each model definition block begins with an opening curly brace `{` and ends with a closing curly brace `}`.
+
+The first significant line in a block consists of five entries separated by space ` ` characters:
 
 1. section identifier (alphanumeric)
 2. path to the spectroscopic data file
-3. photon wavelength (Å) specifying the begin of the section (0 = as in data file)
-4. photon wavelength (Å) specifying the end of the section (0 = as in data file)
-5. number of Legendre basis polynomials to be used to model the background continuum (0 = constant, 1 = linear, 2 = quadratic, 3 = cubic)
+3. photon wavelength (Å) specifying the begin of the data section (0 = as in data file)
+4. photon wavelength (Å) specifying the end of the data section (0 = as in data file)
+5. degree of the Legendre polynomial to model the background continuum (0, 1, 2, 3, ...)
 
 ````````
 {
@@ -61,8 +69,15 @@ A model definition block specifies a single region of spectral data, here termed
 %
 ````````
 
-Average spectral resolution (R = λ/∆λ) of the instrument within the section.
+The second significant line in a block specifies the spectral resolution (R = λ/∆λ) of the spectroscopic data. The spectral resolution is a model parameters and may be optimized. The line consists of five entries separated by space ` ` characters:
 
+1. initial value of the spectral resolution λ/∆λ (in units of 1E+3)
+2. minimum value of the spectral resolution λ/∆λ (only used, if optimisation is switched on)
+3. maximum value of the spectral resolution λ/∆λ (only used, if optimisation is switched on)
+4. integer value to switch the optimisation of this parameter on (1 = on, 0 = off, missing = off)
+5. the identifier of a different model definition block (optional)
+
+The reference to a different model definition block adopts the values from entries 1 - 4 defined in the referred block to the spectral resolution of the referring block. In this case, the values specified at entries 1 - 4 in the referring block are ignored.    
 
 ````````
 % spectral resolution (1E+3)
@@ -71,7 +86,7 @@ Average spectral resolution (R = λ/∆λ) of the instrument within the section.
 %
 ````````
 
-TBD.
+The subsequent lines specify the profile function parameters. Here Doppler profiles are used. 
 
 ````````
 % absorption lines
@@ -88,7 +103,7 @@ TBD.
 
 ````````
 
-TBD.
+Further profile function parameters blocks are specified in the same manner. Some make references to the first profile function parameter block.
 
 ````````
   C_I_3P1-3D2_1 % C I*
@@ -181,7 +196,7 @@ TBD.
 }
 ````````
 
-Second section.
+The first model definition block is closed with a curly brace `}`. A second model definition block is opened `{`. The spectral resolution and profile function parameter blocks make references to corresponding parameters defined in the first model definition block.
 
 ````````
 {
@@ -294,7 +309,7 @@ Second section.
   0             0           0           0           C_I_3P2-3D2_2
 ````````
 
-Generic lines (unidentified species)
+The remaining parameter blocks specify three generic lines (unidentified lines) that are modelled by Doppler profile functions of the same width.
 
 ````````
   G1 % generic
@@ -322,3 +337,5 @@ Generic lines (unidentified species)
   12.0          10.0        14.0        1
 }
 ````````
+
+The model definition block is closed with a closing curly brace `}`. No further model definition blocks are specified. Here you may want to add any text like references or additional notes.
