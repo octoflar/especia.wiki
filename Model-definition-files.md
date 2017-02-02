@@ -34,7 +34,7 @@ The Doppler profile function to infer a tenable variation of the fine-structure 
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of the particle column number density (cm-2)
+6. decadic logarithm of the particle (atom or ion) column number density (cm-2)
 7. relativistic correction coefficient
 8. variation of the fine-structure constant Δα/α (1E-6)
 
