@@ -103,15 +103,15 @@ The reference to a different profile function parameter block adopts the values 
 ````````
 % absorption lines
 % id
-% initial       min         max         optimize    reference
+% initial       min         max         optimize    reference    comment
 
   C_I_3P0-3D1_1 % C I
-  1560.3092     0           0           0   % 1. wavelength (A)
-  0.0719        0           0           0   % 2. oscillator strength
-  1.1508        1.150       1.152       1   % 3. cosmological redshift
-  0             -10.0       0.0         0   % 4. radial velocity (km s-1)
-  0             0.0         10.0        1   % 5. line broadening velocity (km s-1)
-  12.0          11.0        14.0        1   % 6. decadic logarithm of particle column density (cm-2)
+  1560.3092     0           0           0                        % 1. wavelength (A)
+  0.0719        0           0           0                        % 2. oscillator strength
+  1.1508        1.150       1.152       1                        % 3. cosmological redshift
+  0             -10.0       0.0         0                        % 4. radial velocity (km s-1)
+  0             0.0         10.0        1                        % 5. line broadening velocity (km s-1)
+  12.0          11.0        14.0        1                        % 6. decadic logarithm of particle column density (cm-2)
 
 ````````
 
