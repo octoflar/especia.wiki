@@ -1,3 +1,3 @@
 # Uncertainty estimates
 
-The uncertainty estimates of model parameters are obtained from the diagonal elements of the rescaled covariance matrix calculated within the CMA evolution strategy. The rescaling is derived from the curvature of the cost function (at its minimum) along the direction of least variance.
+The uncertainties of model parameters are estimated from the rescaled diagonal elements of the covariance matrix that is calculated within the CMA evolution strategy. The rescaling is derived from the curvature of the cost function (at its minimum) along the line of least variance.
