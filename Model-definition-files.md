@@ -13,7 +13,7 @@ Voigt profile functions are required to model extragalactic and interstellar abs
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of column number density of photon absorbing particles (cm-2)
+6. decadic logarithm of column number density of photon-absorbing particles (cm-2)
 7. damping constant (s-1)
 
 ## Doppler profiles
@@ -25,7 +25,7 @@ The Doppler profile function can be used to model extragalactic and interstellar
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of column number density of photon absorbing particles (cm-2)
+6. decadic logarithm of column number density of photon-absorbing particles (cm-2)
 
 The Doppler profile function to infer a tenable variation of the fine-structure constant α in a many-multiplet analysis is defined by eight parameters. The seventh parameter is the sensitivity of the line position with respect to the variation Δα/α which constitutes the eighth parameter: 
 
