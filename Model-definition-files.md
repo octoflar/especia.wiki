@@ -72,9 +72,9 @@ The first significant line in a block consists of five entries separated by spac
 The second significant line in a block specifies the spectral resolution (R = λ/∆λ) of the spectroscopic data. The spectral resolution is a model parameters and may be optimized. The line consists of five entries separated by space ` ` characters:
 
 1. initial value of the spectral resolution λ/∆λ (in units of 1E+3)
-2. minimum value of the spectral resolution λ/∆λ (only used, if optimisation is switched on)
-3. maximum value of the spectral resolution λ/∆λ (only used, if optimisation is switched on)
-4. switch the optimisation of this parameter on (1 = on, 0 or empty = off)
+2. minimum value of the spectral resolution λ/∆λ (only used, if optimization is switched on)
+3. maximum value of the spectral resolution λ/∆λ (only used, if optimization is switched on)
+4. switch the optimization of this parameter on (1 = on, 0 or empty = off)
 5. the identifier of a different model definition block (optional)
 
 The reference to a different model definition block adopts the values from entries 1 - 4 defined in the referred block to the spectral resolution of the referring block. The values specified at entries 1 - 4 in the referring block are ignored.    
@@ -93,9 +93,9 @@ In this example, the identifier denotes a certain fine-structure transition in t
 The remaining text lines in the profile function parameter block specify the profile function parameters. There is one line of text for each profile function parameter. In this example, there are six lines of text. Each line of text consists of five entries separated by space ` ` characters:
 
 1. initial parameter value
-2. minimum parameter value (only used, if optimisation is switched on)
-3. maximum parameter value (only used, if optimisation is switched on)
-4. switch the optimisation of this parameter on (1 = on, 0 or empty = off)
+2. minimum parameter value (only used, if optimization is switched on)
+3. maximum parameter value (only used, if optimization is switched on)
+4. switch the optimization of this parameter on (1 = on, 0 or empty = off)
 5. the identifier of a different profile function definition block (optional)
 
 The reference to a different profile function parameter block adopts the values from entries 1 - 4 defined in the referred block to the corresponding parameter of the referring block. The values specified at entries 1 - 4 in the referring block are ignored. A profile function parameter block may refer to a profile function parameter block defined in a different model definition block (or section). A profile function parameter block may exhibit comments, starting with a `%`character.
