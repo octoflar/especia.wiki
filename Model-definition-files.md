@@ -13,7 +13,7 @@ Voigt profile functions are required to model extragalactic and interstellar abs
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of the particle (atom or ion) column number density (cm-2)
+6. decadic logarithm of column number density of photon absorbing particles (cm-2)
 7. damping constant (s-1)
 
 ## Doppler profiles
@@ -25,7 +25,7 @@ The Doppler profile function can be used to model extragalactic and interstellar
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of the particle (atom or ion) column number density (cm-2)
+6. decadic logarithm of column number density of photon absorbing particles (cm-2)
 
 The Doppler profile function to infer a tenable variation of the fine-structure constant α in a many-multiplet analysis is defined by eight parameters. The seventh parameter is the sensitivity of the line position with respect to the variation Δα/α which constitutes the eighth parameter: 
 
@@ -34,7 +34,7 @@ The Doppler profile function to infer a tenable variation of the fine-structure 
 3. cosmological redshift
 4. radial velocity (km s-1)
 5. line broadening velocity (km s-1)
-6. decadic logarithm of the particle (atom or ion) column number density (cm-2)
+6. decadic logarithm of column number density of photon absorbing particles (cm-2)
 7. relativistic correction coefficient
 8. variation of the fine-structure constant Δα/α (1E-6)
 
@@ -111,7 +111,7 @@ The reference to a different profile function parameter block adopts the values 
   1.1508        1.150       1.152       1   % 3. cosmological redshift
   0             -10.0       0.0         0   % 4. radial velocity (km s-1)
   0             0.0         10.0        1   % 5. line broadening velocity (km s-1)
-  12.0          11.0        14.0        1   % 6. decadic logarithm of the particle column density (cm-2)
+  12.0          11.0        14.0        1   % 6. decadic logarithm of particle column density (cm-2)
 
 ````````
 
