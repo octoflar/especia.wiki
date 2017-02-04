@@ -59,7 +59,7 @@ The first significant line in a block consists of five entries separated by spac
 2. path to the spectroscopic data file
 3. photon wavelength (Å) specifying the begin of the data section (0 = as in data file)
 4. photon wavelength (Å) specifying the end of the data section (0 = as in data file)
-5. degree of the Legendre polynomial to model the background continuum (0, 1, 2, 3, ...)
+5. number of Legendre basis polynomials to model the background continuum (0, 1, 2, 3, ...)
 
 ````````
 {
