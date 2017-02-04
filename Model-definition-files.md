@@ -351,3 +351,5 @@ The remaining parameter blocks specify three generic lines (unidentified lines) 
 ````````
 
 The model definition block is closed with a closing curly brace `}`. No further model definition blocks are specified. Here you may want to add any text like references or additional notes.
+
+Additional example model definition (`.md`) files are included in the `src/test/resources`directory of Especia.
