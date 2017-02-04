@@ -43,4 +43,4 @@ The Xcode project will be named `especia.xcodeproj`.
 
 Especia uses the [Linear Algebra Package](http://www.netlib.org/lapack/), which may already be pre-installed on your system as a shared or static library or a framework. CMake will detect it automatically. Consult your system documentation how to install and use the linear algebra library, if CMake does not detect it.
 
-Many compilers support [OpenMP](http://www.openmp.org) directives for parallel programming. If enabled, Especia will run in parallel on multiple processors. CMake automatically enables OpenMP, if feasible.
+Many compilers support [OpenMP](http://www.openmp.org) directives or C++-11 for parallel programming. Especia will automatically run in parallel on multiple processors, if feasible.
