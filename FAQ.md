@@ -19,7 +19,7 @@ By default `make install` installs into `$HOME/bin`. Read the `install_manifest.
 
 The generic instrument line spread function (LSF) is modelled by a Gaussian, which is cut at four half widths at half maximum (4 HWHM) at a level of 10E-5. The instrument convolution is piecewise integrated by parts (where the error function comes into play).
 
-I think about further developments to allow the use of specific line spread functions necessary for instruments like Hubble's [Cosmic Origins Spectrograph](https://en.wikipedia.org/wiki/Cosmic_Origins_Spectrograph) or ESA's next Earth Explorer [FLEX](https://earth.esa.int/web/guest/missions/esa-future-missions/flex).  
+I plan further developments to allow the use of custom line spread functions necessary for instruments like Hubble's [Cosmic Origins Spectrograph](https://en.wikipedia.org/wiki/Cosmic_Origins_Spectrograph) or ESA's next Earth Explorer [FLEX](https://earth.esa.int/web/guest/missions/esa-future-missions/flex).  
 
 ## Q: Where are the executable files installed?
 
