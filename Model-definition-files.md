@@ -352,7 +352,7 @@ The remaining parameter blocks specify three generic lines (unidentified lines) 
 
 The model definition block is closed with a closing curly brace `}`. No further model definition blocks are specified. Here you may want to add any text like references or additional notes.
 
-A model definition block may declare wavelength intervals to be excluded from the analysis, for instance, because of hits by cosmic rays in the respective regions of the CCD. To exclude such a wavelength interval type, for example:
+A model definition block may declare wavelength intervals to be excluded from the analysis. For instance, because of hits by cosmic rays in the respective regions of the CCD. To exclude such a wavelength interval type:
 
 ````````
 % section
