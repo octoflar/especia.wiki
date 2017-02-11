@@ -74,7 +74,7 @@ The second significant line in a block specifies the spectral resolution (R = λ
 1. initial value of the spectral resolution λ/∆λ (in units of 1E+3)
 2. minimum value of the spectral resolution λ/∆λ (only used, if optimization is switched on)
 3. maximum value of the spectral resolution λ/∆λ (only used, if optimization is switched on)
-4. switch the optimization of this parameter on (1 = on, 0 or empty = off)
+4. switch the optimization of this parameter on (1 = on, 0 = off)
 5. the identifier of a different model definition block (optional)
 
 The reference to a different model definition block adopts the values from entries 1 - 4 defined in the referred block to the spectral resolution of the referring block. The values specified at entries 1 - 4 in the referring block are ignored.    
@@ -95,7 +95,7 @@ The remaining text lines in the profile function parameter block specify the pro
 1. initial parameter value
 2. minimum parameter value (only used, if optimization is switched on)
 3. maximum parameter value (only used, if optimization is switched on)
-4. switch the optimization of this parameter on (1 = on, 0 or empty = off)
+4. switch the optimization of this parameter on (1 = on, 0 = off)
 5. the identifier of a different profile function definition block (optional)
 
 The reference to a different profile function parameter block adopts the values from entries 1 - 4 defined in the referred block to the corresponding parameter of the referring block. The values specified at entries 1 - 4 in the referring block are ignored. A profile function parameter block may refer to a profile function parameter block defined in a different model definition block (or section). A profile function parameter block may exhibit comments, starting with a `%`character.
@@ -372,4 +372,4 @@ You may exclude more than a single wavelength interval by appending more interva
 
 Additional example model definition (`.md`) files are included with the test resources of Especia.
 
-*Please note that Especia does not check the correctness of a model definition file. Some mistakes, like self references and cyclic references are detected and reported. Most other mistakes, like specifying inconsistent minimum and maximum parameter values are not detected. It is your responsibility to specify a correct model definition file.*
+*Please note that Especia does not check the correctness of a model definition file. Some mistakes, like self references and cyclic references are detected and reported. Most other mistakes, like specifying inconsistent minimum and maximum parameter bounds are not detected. It is your responsibility to specify a correct model definition file.*
