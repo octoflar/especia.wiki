@@ -352,4 +352,22 @@ The remaining parameter blocks specify three generic lines (unidentified lines) 
 
 The model definition block is closed with a closing curly brace `}`. No further model definition blocks are specified. Here you may want to add any text like references or additional notes.
 
+A model definition block may declare wavelength intervals to be excluded from the analysis, for instance, because of hits by cosmic rays in the respective regions of the CCD. To exclude such a wavelength interval type, for example:
+
+````````
+% section
+% id            source          begin       end         polynomials     exclude
+  Fe_II_2383    uves_5800.dat   5110.00     5140.00     3               5124.0 5126.0
+
+````````
+
+You may exclude more than a single wavelength interval by appending more intervals to the first line of the model definition block:
+
+````````
+% section
+% id            source          begin       end         polynomials     exclude
+  Fe_II_2383    uves_5800.dat   5110.00     5140.00     3               5124.0 5126.0   5131.0 5133.0   ...
+
+````````
+
 Additional example model definition (`.md`) files are included with the test resources of Especia.
