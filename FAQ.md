@@ -29,7 +29,7 @@ By default `make install` puts the executable files into `$HOME/bin`. Read the `
 
 Besides the actual result, Especia result files include all information necessary to reconstruct the source information that lead to the result: the command line used to invoke Especia, the model definition file, the spectroscopic data, and an Especia version identifier.
 
-This redundancy is inspired by the idea of *reversible computation*. Any computer algorithm `A` that maps `m` bits of input plus `n` spare bits (all zero) to `m + n` bits of output (the first `m` bits containing a copy of the input and the last `n` bits containing the actual result) is reversible. Constructing the reverse algorithm `R` merely involves zeroing the `n` result bits. Note that the reverse algorithm is not reversible!
+This redundancy is inspired by the idea of *reversible computation*. Any computer algorithm `A` that maps `m` bits of input plus `n` spare bits (all zero) to `m + n` bits of output (the first `m` bits containing a copy of the input and the last `n` bits containing the actual result) is reversible. Constructing the reverse algorithm `R` merely involves discarding the `n` result bits.
 
 Especia is a reversible computer algorithm to proactively enable traceability of code, spectroscopic data, model defintions, and results.
 
