@@ -43,11 +43,11 @@ The Doppler profile function to infer a tenable variation of the fine-structure 
 
 Especia model definition files are text files using the US-ASCII character set. This example data file starts with a comment on what the data is and where it comes from. The comment mark is the percent `%` character. All characters from the comment mark `%` to the end of the line are ignored by Especia. Empty lines are ignored, too. 
 
-````````
+```
 % Example model definition file
 % Copyright (c) 2016 Ralf Quast
 %
-````````
+```
 
 In fact, any text not typed in a `{ model definition block }` is ignored. You may type anything you want outside a model definition block, except curly braces `{` and `}`.
 
@@ -61,13 +61,13 @@ The first significant line in a block consists of five entries separated by spac
 4. photon wavelength (Å) specifying the end of the data section (0 = as in data file)
 5. number of Legendre basis polynomials to model the background continuum (0, 1, 2, ...)
 
-````````
+```
 {
 % section 1
 % id            source                  begin       end         polynomials
   C_I_1560      /data/virtual1561.dat   3355.00     3359.00     3
 %
-````````
+```
 
 The second significant line in a block specifies the spectral resolution (R = λ/∆λ) of the spectroscopic data. The spectral resolution is a model parameters and may be optimized. The line consists of five entries separated by space ` ` characters:
 
@@ -79,12 +79,12 @@ The second significant line in a block specifies the spectral resolution (R = λ
 
 The reference to a different model definition block adopts the values from entries 1 - 4 defined in the referred block to the spectral resolution of the referring block. The values specified at entries 1 - 4 in the referring block are ignored.    
 
-````````
+```
 % spectral resolution (1E+3)
 % initial       min         max         optimize    reference
   50            40          60          0
 %
-````````
+```
 
 The subsequent lines specify the profile function parameters. Here Doppler profile functions are used. Each profile function is specified by an individual parameter block. Each parameter block starts with a single text line that specifies an alphanumeric identifier of the profile function.
 
@@ -100,7 +100,7 @@ The remaining text lines in the profile function parameter block specify the pro
 
 The reference to a different profile function parameter block adopts the values from entries 1 - 4 defined in the referred block to the corresponding parameter of the referring block. The values specified at entries 1 - 4 in the referring block are ignored. A profile function parameter block may refer to a profile function parameter block defined in a different model definition block (or section). A profile function parameter block may exhibit comments, starting with a `%`character.
 
-````````
+```
 % absorption lines
 % id
 % initial       min         max         optimize    reference    comment
@@ -113,11 +113,11 @@ The reference to a different profile function parameter block adopts the values 
   0             0.0         10.0        1                        % 5. line broadening velocity (km s-1)
   12.0          11.0        14.0        1                        % 6. decadic logarithm of particle column density (cm-2)
 
-````````
+```
 
 Further profile function parameters blocks are specified in the same manner. Some make references to the first profile function parameter block. *Profile function identifiers must be unique.*
 
-````````
+```
   C_I_3P1-3D2_1 % C I*
   1560.6822     0           0           0
   0.0539        0           0           0
@@ -206,11 +206,11 @@ Further profile function parameters blocks are specified in the same manner. Som
   0             0           0           0           C_I_3P0-3D1_2
   0             0           0           0           C_I_3P2-3D2_2
 }
-````````
+```
 
 The first model definition block is closed with a curly brace `}`. A second model definition block is opened `{`. The spectral resolution and profile function parameter blocks make references to corresponding parameters defined in the first model definition block. *Model definition block identifiers must be unique.*
 
-````````
+```
 {
 % section 2
 % id            source                  begin       end         polynomials
@@ -319,11 +319,11 @@ The first model definition block is closed with a curly brace `}`. A second mode
   0             0           0           0           C_I_3P0-3D1_2
   0             0           0           0           C_I_3P0-3D1_2
   0             0           0           0           C_I_3P2-3D2_2
-````````
+```
 
 The remaining parameter blocks specify three generic lines (unidentified lines) that are modelled by Doppler profile functions of the same width.
 
-````````
+```
   G1 % generic
   3564.10       3563.90     3564.20     1
   1.0           0           0           0
@@ -348,27 +348,27 @@ The remaining parameter blocks specify three generic lines (unidentified lines) 
   0             0           0           0           G1
   12.0          10.0        14.0        1
 }
-````````
+```
 
 The model definition block is closed with a closing curly brace `}`. No further model definition blocks are specified. Here you may want to add any text like references or additional notes.
 
 A model definition block may declare wavelength intervals to be excluded from the analysis. For instance, because of hits by cosmic rays in the respective regions of the CCD. To exclude such a wavelength interval type:
 
-````````
+```
 % section
 % id            source          begin       end         polynomials     exclude
   Fe_II_2383    uves_5800.dat   5110.00     5140.00     3               5124.0 5126.0
 
-````````
+```
 
 You may exclude more than a single wavelength interval by appending more intervals to the first line of the model definition block:
 
-````````
+```
 % section
 % id            source          begin       end         polynomials     exclude
   Fe_II_2383    uves_5800.dat   5110.00     5140.00     3               5124.0 5126.0   5131.0 5133.0   ...
 
-````````
+```
 
 Additional example model definition (`.md`) files are included with the test resources of Especia.
 
