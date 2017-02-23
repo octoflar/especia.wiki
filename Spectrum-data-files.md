@@ -13,15 +13,15 @@ Lines beginning with a hash mark `#` are interpreted as comments. Inline comment
 
 The example data file starts with a comment on what the data is and where it comes from. The comment mark is the hash `#` character.
 
-````````
+```
 # Example data
 # Copyright (c) 2016 Ralf Quast
 #
-````````
+```
 
 The data sections starts with a comment that explains the columns. The actual numbers follow in records of four columns, separated by space ` ` characters. Data records not to be considered in the analysis (e.g. hits by cosmic rays) are to be indicated by the number `0` in the fourth column.  
 
-````````
+```
 #  Wavelength (A)         Flux (arb. unit)        Flux uncertainty (arb. unit)  Mask (0 = bad)
    3355.00000000000        1.01011958523995       1.875573987277340E-002
    3355.01250000000       0.982919755353500       1.842703329222910E-002
@@ -44,7 +44,7 @@ The data sections starts with a comment that explains the columns. The actual nu
    3355.22500000000       0.986233534891399       1.850825642660377E-002        0
    3355.23750000000        1.00185330468379       1.862495340359952E-002
    ...
-````````
+```
 
 The number format is flexible and the number of space characters used to separate them is arbitrary. In the above example *the wavelength sampling is equidistant*. You may use spectroscopic data with non-equidistant sampling, for data sections not too long, but you are *not* encouraged to do this. 
  
