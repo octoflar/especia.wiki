@@ -11,7 +11,7 @@ To build and test the Especia software `cd` into the project root directory and 
 
 Your build runs fine, if the lines printed to the console read like:
 
-``````
+```
 Test project especia/cmake-build-release
     Start 1: especid_test
 1/4 Test #1: especid_test .....................   Passed    1.10 sec
@@ -25,7 +25,7 @@ Test project especia/cmake-build-release
 100% tests passed, 0 tests failed out of 4
 
 Total Test time (real) = 981.40 sec
-``````
+```
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` directory. Small differences in numbers are normal, however.
 
