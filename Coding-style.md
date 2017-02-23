@@ -4,7 +4,7 @@ Especia code is written in [snake case](https://en.wikipedia.org/wiki/Snake_case
 
 The coding style is based on the default [CLion](https://www.jetbrains.com/clion/) scheme:
 
-````````
+```
 <code_scheme name="Especia">
   <Objective-C-extensions>
     <file>
@@ -32,4 +32,4 @@ The coding style is based on the default [CLion](https://www.jetbrains.com/clion
     </extensions>
   </Objective-C-extensions>
 </code_scheme>
-````````
+```
