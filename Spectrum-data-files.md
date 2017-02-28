@@ -9,6 +9,8 @@ Spectroscopic data for Especia are expected to be in a variant of character-sepa
 
 Lines beginning with a hash mark `#` are interpreted as comments. Inline comments (comments not beginning at the beginning of a line) are not permitted. Empty lines are ignored. The character set is US-ASCII.
 
+The number format is flexible and the number of space characters used to separate them is arbitrary. The wavelength sampling must be equidistant for most accurate modelling of the instrumental convolution. If you use spectroscopic data with a non-equidistant sampling, the instrumental convolution will be accurate at the center of a data section, but will become more inaccurate farther away. For data sections not too long, however, the inaccuracy may be acceptable.
+
 # Example
 
 The example data file starts with a comment on what the data is and where it comes from. The comment mark is the hash `#` character.
@@ -46,4 +48,4 @@ The data sections starts with a comment that explains the columns. The actual nu
    ...
 ```
 
-The number format is flexible and the number of space characters used to separate them is arbitrary. In the example above *the wavelength sampling is equidistant*. If you use spectroscopic data with a non-equidistant sampling, the instrumental convolution will be accurate at the center of a data section, but will become more inaccurate farther away. For data sections not too long, however, the loss in accuracy may be acceptable.
+In the example above the wavelength sampling is equidistant.
