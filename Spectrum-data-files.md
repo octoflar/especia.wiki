@@ -2,7 +2,7 @@
 
 Spectroscopic data for Especia are expected to be in a variant of character-separated values format. Two columns must contain the *wavelength* (Å) and the *spectral flux* (arbitrary unit) of the spectrum. The optional third column may contain the *spectral flux uncertainty*. The optional fourth column may exhibit a *data mask*, indicating a data record not to be considered. In summary, the four columns are:
 
-1. Wavelength (Å)
+1. Wavelength (Å, equidistant)
 2. Spectral flux (arbitrary unit)
 3. Spectral flux uncertainty (same arbitrary unit) - *optional*
 4. Mask (0 = bad) - *optional*
@@ -46,5 +46,4 @@ The data sections starts with a comment that explains the columns. The actual nu
    ...
 ```
 
-The number format is flexible and the number of space characters used to separate them is arbitrary. In the above example *the wavelength sampling is equidistant*. You may use spectroscopic data with non-equidistant sampling, for data sections not too long, but you are *not* encouraged to do this. 
- 
+The number format is flexible and the number of space characters used to separate them is arbitrary. In the example above *the wavelength sampling is equidistant*. If you use spectroscopic data with a non-equidistant sampling, the instrumental convolution will be accurate at the center of a data section, but will become more inaccurate farther away. For data sections not too long, however, the loss in accuracy may be acceptable.
