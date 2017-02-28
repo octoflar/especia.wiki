@@ -2,7 +2,7 @@
 
 Spectroscopic data for Especia are expected to be in a variant of character-separated values format. Two columns must contain the *wavelength* (Å) and the *spectral flux* (arbitrary unit) of the spectrum. The optional third column may contain the *spectral flux uncertainty*. The optional fourth column may exhibit a *data mask*, indicating a data record not to be considered. In summary, the four columns are:
 
-1. Wavelength (Å, equidistant)
+1. Wavelength (Å)
 2. Spectral flux (arbitrary unit)
 3. Spectral flux uncertainty (same arbitrary unit) - *optional*
 4. Mask (0 = bad) - *optional*
