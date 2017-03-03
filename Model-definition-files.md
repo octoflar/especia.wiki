@@ -69,11 +69,11 @@ The first significant line in a block consists of five entries separated by spac
 %
 ```
 
-The second significant line in a block specifies the spectral resolution (R = λ/∆λ) of the spectroscopic data. The spectral resolution is a model parameters and may be optimized. The line consists of five entries separated by space ` ` characters:
+The second significant line in a block specifies the spectral resolution (R = λ/∆λ, to be specified in units of 1000.0) of the spectroscopic data. The spectral resolution is a model parameters and may be optimized. The line consists of five entries separated by space ` ` characters:
 
-1. initial value of the spectral resolution λ/∆λ (in units of 1E+3)
-2. minimum value of the spectral resolution λ/∆λ (only used, if optimization is switched on)
-3. maximum value of the spectral resolution λ/∆λ (only used, if optimization is switched on)
+1. value of the spectral resolution λ/∆λ (only used if optimization is switched *off*)
+2. minimum value of the spectral resolution λ/∆λ (only used if optimization is switched *on*)
+3. maximum value of the spectral resolution λ/∆λ (only used if optimization is switched *on*)
 4. switch the optimization of this parameter on (1 = on, 0 = off)
 5. the identifier of a different model definition block (optional)
 
@@ -92,9 +92,9 @@ In this example, the identifier denotes a certain fine-structure transition in t
 
 The remaining text lines in the profile function parameter block specify the profile function parameters. There is one line of text for each profile function parameter. In this example, there are six lines of text. Each line of text consists of five entries separated by space ` ` characters:
 
-1. initial parameter value
-2. minimum parameter value (only used, if optimization is switched on)
-3. maximum parameter value (only used, if optimization is switched on)
+1. parameter value (only used, if optimization is switched *off*)
+2. minimum parameter value (only used, if optimization is switched *on*)
+3. maximum parameter value (only used, if optimization is switched *on*)
 4. switch the optimization of this parameter on (1 = on, 0 = off)
 5. the identifier of a different profile function definition block (optional)
 
