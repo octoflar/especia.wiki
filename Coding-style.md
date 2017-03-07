@@ -5,7 +5,10 @@ Especia code is written in [snake case](https://en.wikipedia.org/wiki/Snake_case
 The coding style is based on the default [CLion](https://www.jetbrains.com/clion/) scheme:
 
 ```
-<code_scheme name="Especia">
+<code_scheme name="Project">
+  <Objective-C>
+    <option name="INTRODUCE_STATIC_CONSTS" value="false" />
+  </Objective-C>
   <Objective-C-extensions>
     <file>
       <option name="com.jetbrains.cidr.lang.util.OCDeclarationKind" value="Import" />
