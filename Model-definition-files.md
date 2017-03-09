@@ -16,6 +16,8 @@ Voigt profile functions are required to model extragalactic and interstellar abs
 6. decadic logarithm of column number density of photon-absorbing particles (cm-2)
 7. damping constant (s-1)
 
+[The curve of growth](https://doi.org/10.6084/m9.figshare.994245.v1) illustrates the dependence of the Voigt profile on the particle column number density.
+
 ## Doppler profiles
 
 The Doppler profile function can be used to model extragalactic and interstellar metal absorption lines. Because Lorentzian broadening is negligible, the damping constant is not relevant. A Doppler profile function is defined by six parameters:
