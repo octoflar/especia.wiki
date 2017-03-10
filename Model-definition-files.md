@@ -16,7 +16,7 @@ Voigt profile functions are required to model extragalactic and interstellar abs
 6. decadic logarithm of column number density of photon-absorbing particles (cm-2)
 7. damping constant (s-1)
 
-[The curve of growth](https://doi.org/10.6084/m9.figshare.994245.v2) illustrates the dependence of the Voigt profile on the particle column number density.
+[The curve of growth](https://doi.org/10.6084/m9.figshare.994245) illustrates the dependence of the Voigt profile on the particle column number density.
 
 ## Doppler profiles
 
