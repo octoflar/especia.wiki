@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-## Q: How do I acknowledge the use of this software?
+## Q: How do I acknowledge the use of Especia?
 
 To acknowledge the use of Especia, please cite:
 
@@ -41,7 +41,7 @@ Since my implementation of the algorithm performs well and is fast enough, there
 
 ## Q: Why is Especia written in C++?
 
-When I started developing Especia C++ was the only programming language I knew. Today I would probably go for modern Fortran because of its powerful vector and matrix facilities. But I like C++ and think it is a good choice, too.
+When I started developing Especia, C++ was the only programming language I knew. Today I would probably go for modern Fortran because of its powerful vector and matrix facilities. But I like C++ and think it is a very good choice, too.
 
 ## Q: Why is this software named *Especia*?
 
