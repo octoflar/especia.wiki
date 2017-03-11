@@ -45,4 +45,4 @@ When I started developing Especia C++ was the only programming language I knew. 
 
 ## Q: Why is this software named *Especia*?
 
-It is a form of acronym, obtained from **E**volutionary **spec**trum **i**nversion and **a**nalysis. It is the spanish word for *spice*, too, which is the most important and valuable substance in the universe of *Dune*, an epic science fiction novel by American author Frank Herbert.
+It is a form of acronym, obtained from <u>e</u>volutionary <u>spec</u>trum <u>i</u>nversion and <u>a</u>nalysis. It is the spanish word for *spice*, too, which is the most important and valuable substance in the universe of *Dune*, an epic science fiction novel by American author Frank Herbert.
