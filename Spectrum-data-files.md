@@ -48,4 +48,4 @@ The data sections starts with a comment that explains the columns. The actual nu
    ...
 ```
 
-In the example above the wavelength sampling is equidistant.
+In the example above the wavelength sampling is equidistant. Additional example spectrum data (`.dat`) files are included with the test resources of Especia.
