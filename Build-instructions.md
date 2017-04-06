@@ -13,14 +13,14 @@ Your build runs fine, if the lines printed to the console read like:
 
 ```
 Test project especia/cmake-build-release
-    Start 1: test1
-1/4 Test #1: test1 ............................   Passed    1.16 sec
-    Start 2: test2
-2/4 Test #2: test2 ............................   Passed   39.43 sec
-    Start 3: test3
-3/4 Test #3: test3 ............................   Passed   91.32 sec
-    Start 4: test4
-4/4 Test #4: test4 ............................   Passed  820.88 sec
+    Start 1: especid_test
+1/4 Test #1: especid_test .....................   Passed    1.16 sec
+    Start 2: especiv_test
+2/4 Test #2: especiv_test .....................   Passed   39.43 sec
+    Start 3: especix_test
+3/4 Test #3: especix_test .....................   Passed   91.32 sec
+    Start 4: especia_test
+4/4 Test #4: especia_test .....................   Passed  820.88 sec
 
 100% tests passed, 0 tests failed out of 4
 
