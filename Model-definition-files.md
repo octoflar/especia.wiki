@@ -374,6 +374,6 @@ You may exclude more than a single wavelength interval by appending more interva
 
 ```
 
-Additional example model definition (`.md`) files are included with the test resources of Especia.
+Additional example model definition (`.md`) files are included with the documentation of Especia.
 
 *Please note that Especia does not check the correctness of a model definition file. Some mistakes, like self references and cyclic references are detected and reported. Most other mistakes, like specifying inconsistent minimum and maximum parameter bounds are not detected. It is your responsibility to specify a correct model definition file.*
