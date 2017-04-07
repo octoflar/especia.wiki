@@ -13,27 +13,29 @@ Your build runs fine, if the lines printed to the console read like:
 
 ```
 Running tests...
-Test project especia/cmake-build-release
+Test project /Users/ralf/Developer/github/especia/cmake-build-release
     Start 1: integrator_test
-1/6 Test #1: integrator_test ..................   Passed    0.00 sec
+1/7 Test #1: integrator_test ..................   Passed    0.00 sec
     Start 2: optimizer_test
-2/6 Test #2: optimizer_test ...................   Passed    1.86 sec
-    Start 3: especid_test
-3/6 Test #3: especid_test .....................   Passed    1.18 sec
-    Start 4: especiv_test
-4/6 Test #4: especiv_test .....................   Passed   38.40 sec
-    Start 5: especix_test
-5/6 Test #5: especix_test .....................   Passed   90.94 sec
-    Start 6: especia_test
-6/6 Test #6: especia_test .....................   Passed  848.08 sec
+2/7 Test #2: optimizer_test ...................   Passed    1.90 sec
+    Start 3: profiles_test
+3/7 Test #3: profiles_test ....................   Passed    0.00 sec
+    Start 4: especid_test
+4/7 Test #4: especid_test .....................   Passed    1.19 sec
+    Start 5: especiv_test
+5/7 Test #5: especiv_test .....................   Passed   39.26 sec
+    Start 6: especix_test
+6/7 Test #6: especix_test .....................   Passed   90.84 sec
+    Start 7: especia_test
+7/7 Test #7: especia_test .....................   Passed  848.24 sec
 
-100% tests passed, 0 tests failed out of 6
+100% tests passed, 0 tests failed out of 7
 
 Label Time Summary:
-system    = 978.61 sec (4 tests)
-unit      =   1.87 sec (2 tests)
+system    = 979.52 sec (4 tests)
+unit      =   1.91 sec (3 tests)
 
-Total Test time (real) = 980.49 sec
+Total Test time (real) = 981.44 sec
 ```
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
