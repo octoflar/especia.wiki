@@ -32,7 +32,7 @@ Label Time Summary:
 unit      =   1.87 sec (2 tests)
 system    = 952.79 sec (4 tests)
 
-Total Test time (real) = 954.80 sec
+Total Test time (real) = 954.66 sec
 ```
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
