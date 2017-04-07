@@ -7,7 +7,7 @@ Spectroscopic data for Especia are expected to be in a variant of character-sepa
 3. Spectral flux uncertainty (same arbitrary unit) - *optional*
 4. Mask (0 = bad) - *optional*
 
-Lines beginning with a hash mark `#` are interpreted as comments. Inline comments (comments not beginning at the beginning of a line) are not permitted. Empty lines are ignored. The character set is US-ASCII.
+Lines with a hash mark `#`, an exclamation point `!` or a percent sign `%` in the first text column are interpreted as comments. Inline comments are not permitted. Empty lines are ignored. The character set is US-ASCII.
 
 The number format is flexible and the number of space characters used to separate them is arbitrary. *The wavelength sampling must be equidistant for most accurate modelling of the instrumental convolution.* If you use spectroscopic data with a non-equidistant sampling, the instrumental convolution will be accurate at the center of a data section, but will become more inaccurate farther away. For data sections not too long, however, the inaccuracy may be acceptable.
 
