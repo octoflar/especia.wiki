@@ -29,8 +29,8 @@ Test project especia/cmake-build-release
 100% tests passed, 0 tests failed out of 6
 
 Label Time Summary:
-unit      =   1.87 sec (2 tests)
 system    = 952.79 sec (4 tests)
+unit      =   1.87 sec (2 tests)
 
 Total Test time (real) = 954.66 sec
 ```
