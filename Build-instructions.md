@@ -12,27 +12,28 @@ To build and test the Especia software `cd` into the project root directory and 
 Your build runs fine, if the lines printed to the console read like:
 
 ```
+Running tests...
 Test project especia/cmake-build-release
     Start 1: integrator_test
-1/6 Test #1: integrator_test ..................   Passed    0.01 sec
+1/6 Test #1: integrator_test ..................   Passed    0.00 sec
     Start 2: optimizer_test
 2/6 Test #2: optimizer_test ...................   Passed    1.86 sec
     Start 3: especid_test
-3/6 Test #3: especid_test .....................   Passed    1.16 sec
+3/6 Test #3: especid_test .....................   Passed    1.18 sec
     Start 4: especiv_test
-4/6 Test #4: especiv_test .....................   Passed   39.43 sec
+4/6 Test #4: especiv_test .....................   Passed   38.40 sec
     Start 5: especix_test
-5/6 Test #5: especix_test .....................   Passed   91.32 sec
+5/6 Test #5: especix_test .....................   Passed   90.94 sec
     Start 6: especia_test
-6/6 Test #6: especia_test .....................   Passed  820.88 sec
+6/6 Test #6: especia_test .....................   Passed  848.08 sec
 
 100% tests passed, 0 tests failed out of 6
 
 Label Time Summary:
-system    = 952.79 sec (4 tests)
+system    = 978.61 sec (4 tests)
 unit      =   1.87 sec (2 tests)
 
-Total Test time (real) = 954.66 sec
+Total Test time (real) = 980.49 sec
 ```
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
