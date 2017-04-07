@@ -12,8 +12,7 @@ To build and test the Especia software `cd` into the project root directory and 
 Your build runs fine, if the lines printed to the console read like:
 
 ```
-Running tests...
-Test project /Users/ralf/Developer/github/especia/cmake-build-release
+Test project especia/cmake-build-release
     Start 1: integrator_test
 1/7 Test #1: integrator_test ..................   Passed    0.00 sec
     Start 2: optimizer_test
@@ -30,10 +29,6 @@ Test project /Users/ralf/Developer/github/especia/cmake-build-release
 7/7 Test #7: especia_test .....................   Passed  848.24 sec
 
 100% tests passed, 0 tests failed out of 7
-
-Label Time Summary:
-system    = 979.52 sec (4 tests)
-unit      =   1.91 sec (3 tests)
 
 Total Test time (real) = 981.44 sec
 ```
