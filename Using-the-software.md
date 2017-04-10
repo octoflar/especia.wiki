@@ -2,7 +2,7 @@
 
 For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. 
 
-A summary is listed in the table below, where {_name_} denotes a mandatory parameter, {_names_} denotes a space-separated list of mandatory parameters, [_name_] denotes an optional parameter, and [...] denotes an optional component of a command.
+A summary is listed in the table below, where _{name}_ denotes a mandatory parameter, _{names}_ denotes a space-separated list of mandatory parameters, _[name]_ denotes an optional parameter, and _[...]_ denotes an optional component of a command.
 
 <table>
 <tr align="left" valign="top">
@@ -46,11 +46,11 @@ A summary is listed in the table below, where {_name_} denotes a mandatory param
 <td>Extract model definition</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>erun</strong> {<em>result file</em>} {<em>target file</em>} [<em>cost function values</em>]</td>
+<td><strong>erun</strong> {<em>result file</em>} {<em>target file</em>} [<em>values</em>]</td>
 <td>Re-run a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>etee</strong> {<em>flux file</em>} {<em>uncertainty file</em>} [<em>skip</em>] [<strong>&gt;</strong> {<em>target file</em>}]</td>
+<td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [<strong>&gt;</strong> {<em>target file</em>}]</td>
 <td>Merge separate flux and uncertainty data</td>
 </tr>
 </table>
