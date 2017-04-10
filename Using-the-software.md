@@ -1,6 +1,6 @@
 # Using the software
 
-A summary of commands is listed in the tables below, where {_name_} denotes a mandatory argument, {_names_} denotes a list of mandatory arguments, [_name_] denotes an optional argument, and [...] denotes an optional part of the command line.
+A summary of commands is listed in the tables below, where _{argument}_ denotes a mandatory argument, _[argument]_ denotes an optional argument, and _[...]_ denotes an optional part of the command line.
 
 <table>
 <tr align="left" valign="top">
@@ -8,64 +8,64 @@ A summary of commands is listed in the tables below, where {_name_} denotes a ma
 <th>Purpose</th>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especia</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
+<td><strong>especia</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a many-multiplet inversion</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especid</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
+<td><strong>especid</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a Doppler profile inversion</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especiv</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
+<td><strong>especiv</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a Voigt profile inversion (pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especix</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
+<td><strong>especix</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a Voigt profile inversion (extended pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>ecom</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
+<td><strong>ecom</strong> &lt; {result file} [&gt; {target file}]</td>
 <td>Extract the command included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>edat</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
+<td><strong>edat</strong> &lt; {result file} [&gt; {target file}]</td>
 <td>Extract the section data included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>elog</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
+<td><strong>elog</strong> &lt; {result file} [&gt; {target file}]</td>
 <td>Extract the log data included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>emes</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
+<td><strong>emes</strong> &lt; {result file} [&gt; {target file}]</td>
 <td>Extract the status messages included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>emod</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
+<td><strong>emod</strong> &lt; {result file} [&gt; {target file}]</td>
 <td>Extract the model definition included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>erun</strong> {<em>result file</em>} {<em>target file</em>} [<em>values</em>]</td>
+<td><strong>erun</strong> {result file} {target file} [values]</td>
 <td>Run the command included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>lines to skip</em>] [&gt; {<em>target file</em>}]</td>
+<td><strong>etee</strong> {flux data file} {uncertainty data file} [lines to skip] [&gt; {target file}]</td>
 <td>Merge separate flux and uncertainty data files</td>
 </tr>
 </table>
    
 <table>
 <tr align="left" valign="top">
-<th width="25%">List</th>
-<th>Arguments</th>
+<th width="25%">List argument</th>
+<th>Elements</th>
 </tr>
 <tr>
 <tr align="left" valign="top">
-<td>{<em>parameters</em>}</td>
-<td>{<em>random seed</em>} {<em>parent number</em>} {<em>population size</em>} {<em>initial global step size</em>} {<em>accuracy goal</em>} {<em>stop generation</em>} {<em>trace modulus</em>}</td>
+<td>{parameters}</td>
+<td>{random seed} {parent number} {population size} {initial step size} {accuracy goal} {stop generation} {trace modulus}</td>
 </tr>
 <tr>
-<td>[<em>values</em>]</td>
-<td>[<em>value of cost function</em>] [<em>value of cost function</em>] ... </td>
+<td>[values]</td>
+<td>[value of cost function] [value of cost function] ... </td>
 </tr>
 </table>
 
@@ -76,79 +76,72 @@ A summary of commands is listed in the tables below, where {_name_} denotes a ma
 <th>Description</th>
 </tr>
 <tr align="left" valign="top">
-<td>{<em>random seed</em>}</td>
+<td>{random seed}</td>
 <td>Positive integer</td>
 <td>The seed of the random number generator</td>
 </tr>
-</tr>
 <tr align="left" valign="top">
-<td>{<em>parent number</em>}</td>
+<td>{parent number}</td>
 <td>Positive integer</td>
 <td>The number of parents of the evolution strategy</td>
 </tr>
-</tr>
 <tr align="left" valign="top">
-<td>{<em>population size</em>}</td>
+<td>{population size}</td>
 <td>Positive integer</td>
 <td>The population size of the evolution strategy (must be twice the parent number or greater)</td>
 </tr>
-</tr>
 <tr align="left" valign="top">
-<td>{<em>initial global step size</em>}</td>
+<td>{initial step size}</td>
 <td>Positive real</td>
 <td>The initial global step size of the evolution strategy</td>
 </tr>
 <tr align="left" valign="top">
-<td>{<em>accuracy goal</em>}</td>
+<td>{accuracy goal}</td>
 <td>Positive real</td>
 <td>The accuracy goal of the evolution strategy</td>
-</tr>
-</tr>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>stop generation</em>}</td>
 <td>Positive integer</td>
 <td>The stop generation of the evolution strategy</td>
 </tr>
-</tr>
 <tr align="left" valign="top">
-<td>{<em>trace modulus</em>}</td>
+<td>{trace modulus}</td>
 <td>Positive integer</td>
 <td>The trace modulus <em>m</em> (every <em>m</em>th generation is logged)</td>
 </tr>
-</tr>
 <tr align="left" valign="top">
-<td>{<em>model file</em>}</td>
+<td>{model file}</td>
 <td>Pathname</td>
 <td>The pathname of the model definition file</td>
 </tr>
 <tr align="left" valign="top">
-<td>{<em>result file</em>}</td>
+<td>{result file}</td>
 <td>Pathname</td>
 <td>The pathname of the HTML result file</td>
 </tr>
 <tr align="left" valign="top">
-<td>{<em>target file</em>}</td>
+<td>{target file}</td>
 <td>Pathname</td>
 <td>The pathname of the target file</td>
 </tr>
 <tr align="left" valign="top">
-<td>[<em>value of cost function</em>]</td>
+<td>[value of cost function]</td>
 <td>Real</td>
 <td>The value of the cost function for a section of spectroscopic data</td>
 </tr>
 <tr align="left" valign="top">
-<td>{<em>flux data file</em>}</td>
+<td>{flux data file}</td>
 <td>Pathname</td>
 <td>The pathname of the flux data file</td>
 </tr>
 <tr align="left" valign="top">
-<td>{<em>uncertainty data file</em>}</td>
+<td>{uncertainty data file}</td>
 <td>Pathname</td>
 <td>The pathname of the uncertainty data file</td>
 </tr>
 <tr align="left" valign="top">
-<td>[<em>lines to skip</em>]</td>
+<td>[lines to skip]</td>
 <td>Unsigned integer</td>
 <td>The number of lines to skip at the beginning of a source file</td>
 </tr>
