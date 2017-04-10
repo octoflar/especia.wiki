@@ -158,6 +158,6 @@ Programs sending `>` output to and receiving `<` input from standard streams may
 
     emod < ${result file} | $(ecom < ${result file}) | tee ${target file} | elog
 
-extracts the model definition (`emod`) and command (`ecom`) from a result HTML file, sends the model definition to the extracted command, which sends its output to `tee`, which echoes its input into a target file and the standard output stream, which is filtered (`elog`) for log messages of the command to display on the console.
+extracts the model definition (`emod`) and command (`ecom`) from a result HTML file, sends the model definition to the extracted command, which sends its output to `tee`, which echoes its input into a target file and the standard output stream, which is filtered (`elog`) for log messages of the command to display.
 
 For further detail, refer to the source code and the example model definition and result HTML files included with Especia.
