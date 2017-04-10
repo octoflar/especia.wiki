@@ -56,7 +56,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 <table>
 <tr align="left" valign="top">
 <th>List</th>
-<th>Components</th>
+<th>Elements</th>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>parameters</em>}</td>
