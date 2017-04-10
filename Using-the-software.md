@@ -135,7 +135,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 </tr>
 <tr align="left" valign="top">
 <td>[value of cost function]</td>
-<td>Real</td>
+<td>Positive real</td>
 <td>The value of the cost function for a section of spectroscopic data</td>
 </tr>
 <tr align="left" valign="top">
