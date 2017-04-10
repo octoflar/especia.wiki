@@ -1,6 +1,6 @@
 # Using the software
 
-For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. A summary is listed below.
+For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. A summary is listed in the table below.
 
 <table>
 <tr align="left" valign="top">
