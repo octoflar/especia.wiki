@@ -10,39 +10,39 @@ A summary is listed in the table below, where _{name}_ denotes a mandatory param
 <th>Purpose</th>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especia</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
+<td><strong>especia</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
 <td>Many-multiplet inversion</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especid</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
+<td><strong>especid</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
 <td>Doppler profile inversion</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especiv</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
+<td><strong>especiv</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
 <td>Voigt profile inversion (pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especix</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
+<td><strong>especix</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
 <td>Voigt profile inversion (extended pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>ecom</strong> <strong>&lt;</strong> {<em>result file</em>} [<strong>&gt;</strong> {<em>target file</em>}]</td>
+<td><strong>ecom</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
 <td>Extract command</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>edat</strong> <strong>&lt;</strong> {<em>result file</em>} [<strong>&gt;</strong> {<em>target file</em>}]</td>
+<td><strong>edat</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
 <td>Extract spectrum data</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>elog</strong> <strong>&lt;</strong> {<em>result file</em>} [<strong>&gt;</strong> {<em>target file</em>}]</td>
+<td><strong>elog</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
 <td>Extract log data</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>emes</strong> <strong>&lt;</strong> {<em>result file</em>} [<strong>&gt;</strong> {<em>target file</em>}]</td>
+<td><strong>emes</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
 <td>Extract status messages</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>emod</strong> <strong>&lt;</strong> {<em>result file</em>} [<strong>&gt;</strong> {<em>target file</em>}]</td>
+<td><strong>emod</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
 <td>Extract model definition</td>
 </tr>
 <tr align="left" valign="top">
@@ -50,7 +50,7 @@ A summary is listed in the table below, where _{name}_ denotes a mandatory param
 <td>Re-run a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [<strong>&gt;</strong> {<em>target file</em>}]</td>
+<td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [&gt; {<em>target file</em>}]</td>
 <td>Merge separate flux and uncertainty data</td>
 </tr>
 </table>
