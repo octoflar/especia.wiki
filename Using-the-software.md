@@ -71,8 +71,8 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 
 <table>
 <tr align="left" valign="top">
-<th width="20%">Argument</th>
-<th width="20%">Type</th>
+<th width="25%">Argument</th>
+<th width="25%">Type</th>
 <th>Description</th>
 </tr>
 <tr align="left" valign="top">
