@@ -1,5 +1,7 @@
 # Using the software
 
+## Command summary
+
 A summary of commands is listed in the tables below, where _{argument}_ denotes a mandatory argument, _{arguments}_ denotes a list of mandatory arguments, _[argument]_ denotes an optional argument, _[arguments]_ denotes a list of optional arguments, and _[...]_ denotes an optional part of the command line.
 
 <table>
@@ -146,6 +148,8 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <td>The number of lines to skip at the beginning of a source file</td>
 </tr>
 </table>
+
+## Concatenation of commands
 
 Programs sending `>` output to and receiving `<` input from standard streams may be concatenated `|` on the command line. For example
 
