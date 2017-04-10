@@ -9,19 +9,19 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 </tr>
 <tr align="left" valign="top">
 <td><strong>especia</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
-<td>Many-multiplet inversion</td>
+<td>Perform a many-multiplet inversion</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especid</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
-<td>Doppler profile inversion</td>
+<td>Perform a Doppler profile inversion</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especiv</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
-<td>Voigt profile inversion (pseudo-Voigt approximation)</td>
+<td>Perform a Voigt profile inversion (pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especix</strong> {<em>parameters</em>} &lt; {<em>model file</em>} [&gt; {<em>result file</em>}]</td>
-<td>Voigt profile inversion (extended pseudo-Voigt approximation)</td>
+<td>Perform a Voigt profile inversion (extended pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>ecom</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
