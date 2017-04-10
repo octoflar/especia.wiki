@@ -17,11 +17,11 @@ For now, refer to the model definition and result HTML files included with the d
 </tr>
 <tr align="left" valign="top">
 <td><strong>especiv</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
-<td>Voigt profile inversion (pseudo-Voigt)</td>
+<td>Voigt profile inversion (pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especix</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
-<td>Voigt profile inversion (extended pseudo-Voigt)</td>
+<td>Voigt profile inversion (extended pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>ecom</strong> <strong>&lt;</strong> {<em>result file</em>} [<strong>&gt;</strong> {<em>target file</em>}]</td>
