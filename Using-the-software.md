@@ -48,7 +48,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 <td>Run the command included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [&gt; {<em>target file</em>}]</td>
+<td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>lines to skip</em>] [&gt; {<em>target file</em>}]</td>
 <td>Merge separate flux and uncertainty data files</td>
 </tr>
 </table>
@@ -134,7 +134,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 <td>Bla</td>
 </tr>
 <tr align="left" valign="top">
-<td>[<em>skip</em>]</td>
+<td>[<em>lines to skip</em>]</td>
 <td>Bla</td>
 </tr>
 </table>
