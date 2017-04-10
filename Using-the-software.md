@@ -4,7 +4,7 @@ For now, refer to the model definition and result HTML files included with the d
 
 <table>
 <tr align="left" valign="top">
-<th width="70%">Program and usage</th>
+<th width="65%">Program and usage</th>
 <th>Purpose</th>
 </tr>
 <tr align="left" valign="top">
