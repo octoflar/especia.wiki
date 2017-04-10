@@ -2,7 +2,7 @@
 
 For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. 
 
-A summary is listed in the table below, where {_name_} denotes a mandatory parameter, {_names_} denotes a space-separated list of mandatory parameters, [_name_] refers to an optional parameter, and [...] denotes an optional component of a command.
+A summary is listed in the table below, where {_name_} denotes a mandatory parameter, {_names_} denotes a space-separated list of mandatory parameters, [_name_] denotes an optional parameter, and [...] denotes an optional component of a command.
 
 <table>
 <tr align="left" valign="top">
