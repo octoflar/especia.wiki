@@ -151,7 +151,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 
 For further detail, refer to the source code and the example model definition and result HTML files included with Especia.
 
-## Concatenating commands
+## Concatenation of commands
 
 Commands sending `>` output to and receiving `<` input from standard streams may be concatenated `|` on the command line. For example
 
