@@ -2,7 +2,6 @@
 
 For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. A summary is listed in the table below.
 
-<small>
 <table>
 <tr align="left" valign="top">
 <th width="70%">Program name and usage</th>
@@ -53,4 +52,3 @@ For now, refer to the model definition and result HTML files included with the d
 <td>Merge separate flux and uncertainty data</td>
 </tr>
 </table>
-</small>
