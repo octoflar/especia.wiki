@@ -109,7 +109,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <td>The accuracy goal of the evolution strategy</td>
 </tr>
 <tr align="left" valign="top">
-<td>{<em>stop generation</em>}</td>
+<td>{stop generation}</td>
 <td>Positive integer</td>
 <td>The stop generation of the evolution strategy</td>
 </tr>
