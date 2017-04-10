@@ -50,7 +50,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <td>Run the command included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>etee</strong> {flux data file} {uncertainty data file} [lines to skip] [&gt; {target file}]</td>
+<td><strong>etee</strong> {flux file} {uncertainty file} [lines to skip] [&gt; {target file}]</td>
 <td>Merge separate flux and uncertainty data files</td>
 </tr>
 </table>
@@ -133,12 +133,12 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <td>The value of the cost function for a section of spectroscopic data</td>
 </tr>
 <tr align="left" valign="top">
-<td>{flux data file}</td>
+<td>{flux file}</td>
 <td>Pathname</td>
 <td>The pathname of the flux data file</td>
 </tr>
 <tr align="left" valign="top">
-<td>{uncertainty data file}</td>
+<td>{uncertainty file}</td>
 <td>Pathname</td>
 <td>The pathname of the uncertainty data file</td>
 </tr>
