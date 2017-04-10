@@ -67,4 +67,4 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 </tr>
 </table>
 
-For additional details, refer to the source code and the example model definition and result HTML files included with the documentation and test resources of Especia.
+For additional detail, refer to the source code and the example model definition and result HTML files included with the documentation and test resources of Especia.
