@@ -45,7 +45,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 </tr>
 <tr align="left" valign="top">
 <td><strong>erun</strong> {<em>result file</em>} {<em>target file</em>} [<em>values</em>]</td>
-<td>Re-run the model included with a result file</td>
+<td>Run the command included with a result file</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [&gt; {<em>target file</em>}]</td>
