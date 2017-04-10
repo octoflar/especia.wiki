@@ -49,7 +49,7 @@ For now, refer to the model definition and result HTML files included with the d
 <td>Re-run a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [<strong>&gt;</strong> {<em>target data file</em>}]</td>
+<td><strong>etee</strong> {<em>flux file</em>} {<em>uncertainty file</em>} [<em>skip</em>] [<strong>&gt;</strong> {<em>target file</em>}]</td>
 <td>Merge separate flux and uncertainty data</td>
 </tr>
 </table>
