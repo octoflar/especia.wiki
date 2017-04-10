@@ -5,7 +5,7 @@ For now, refer to the model definition and result HTML files included with the d
 <table>
 <tr align="left" valign="top">
 <th>Program and usage</th>
-<th>Description</th>
+<th>Purpose</th>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especia</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
