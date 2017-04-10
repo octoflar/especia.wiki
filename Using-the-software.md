@@ -65,7 +65,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 </tr>
 <tr>
 <td>[<em>values</em>]</td>
-<td>[<em>value of cost function</em>] ... </td>
+<td>[<em>value of cost function</em>] [<em>value of cost function</em>] ... </td>
 </tr>
 </table>
 
