@@ -58,12 +58,84 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 <th>List</th>
 <th>Arguments</th>
 </tr>
+<tr>
 <tr align="left" valign="top">
 <td>{<em>parameters</em>}</td>
 <td>{<em>random seed</em>} {<em>parent number</em>} {<em>population size</em>} {<em>initial global step size</em>} {<em>accuracy goal</em>} {<em>stop generation</em>} {<em>trace modulus</em>}</td>
 </tr>
+<tr>
 <td>[<em>values</em>]</td>
 <td>[<em>value of section cost function</em>] ... </td>
+</tr>
+</table>
+
+<table>
+<tr align="left" valign="top">
+<th>Argument</th>
+<th>Description</th>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>random seed</em>}</td>
+<td>Bla</td>
+</tr>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>parent number</em>}</td>
+<td>Bla</td>
+</tr>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>population size</em>}</td>
+<td>Bla</td>
+</tr>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>initial global step size</em>}</td>
+<td>Bla</td>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>accuracy goal</em>}</td>
+<td>Bla</td>
+</tr>
+</tr>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>stop generation</em>}</td>
+<td>Bla</td>
+</tr>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>trace modulus</em>}</td>
+<td>Bla</td>
+</tr>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>model file</em>}</td>
+<td>Bla</td>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>result file</em>}</td>
+<td>Bla</td>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>target file</em>}</td>
+<td>Bla</td>
+</tr>
+<tr align="left" valign="top">
+<td>[<em>value of section cost function</em>]</td>
+<td>Bla</td>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>flux data file</em>}</td>
+<td>Bla</td>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>uncertainty data file</em>}</td>
+<td>Bla</td>
+</tr>
+<tr align="left" valign="top">
+<td>[<em>skip</em>]</td>
+<td>Bla</td>
 </tr>
 </table>
 
