@@ -1,8 +1,6 @@
 # Using the software
 
-For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. 
-
-A summary is listed in the tables below, where _{name}_ denotes a mandatory parameter, _{names}_ denotes a space-separated list of mandatory parameters, _[name]_ denotes an optional parameter, and _[...]_ denotes an optional component of a command.
+A summary of commands is listed in the tables below, where _{name}_ denotes a mandatory parameter, _{names}_ denotes a space-separated list of mandatory parameters, _[name]_ denotes an optional parameter, and _[...]_ denotes an optional component of a command.
 
 <table>
 <tr align="left" valign="top">
@@ -68,3 +66,5 @@ A summary is listed in the tables below, where _{name}_ denotes a mandatory para
 <td>[<em>value of section cost function</em>] ... </td>
 </tr>
 </table>
+
+For additional details, refer to the source code and the example model definition and result HTML files included with the documentation and test resources of Especia.
