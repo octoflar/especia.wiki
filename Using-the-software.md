@@ -149,6 +149,8 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 </tr>
 </table>
 
+For further detail, refer to the source code and the example model definition and result HTML files included with Especia.
+
 ## Concatenating commands
 
 Commands sending `>` output to and receiving `<` input from standard streams may be concatenated `|` on the command line. For example
@@ -156,5 +158,3 @@ Commands sending `>` output to and receiving `<` input from standard streams may
     emod < {result file} | $(ecom < {result file}) | tee {target file} | elog
 
 extracts the model definition (`emod`) and command (`ecom`) from a result HTML file, sends the model definition to the extracted command, which sends its output to the `tee` command, which echoes its input into a target file and the standard output stream, which is filtered (`elog`) for log messages of the extracted command to display.
-
-For further detail, refer to the source code and the example model definition and result HTML files included with Especia.
