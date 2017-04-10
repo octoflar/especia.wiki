@@ -150,7 +150,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 </tr>
 <tr align="left" valign="top">
 <td>[lines to skip]</td>
-<td>Unsigned integer</td>
+<td>Positive integer or zero</td>
 <td>The number of lines to skip at the beginning of a source file</td>
 </tr>
 </table>
