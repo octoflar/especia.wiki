@@ -52,7 +52,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 <td>Merge separate flux and uncertainty data files</td>
 </tr>
 </table>
-
+   
 <table>
 <tr align="left" valign="top">
 <th>List</th>
@@ -154,4 +154,10 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 </tr>
 </table>
 
-For further detail, refer to the source code and the example model definition and result HTML files included with the documentation Especia.
+Programs sending `>` output to and receiving `<` input from standard streams may be concatenated `|` on the command line. For example
+
+    emod < ${result file} | $(ecom < ${result file}) | tee ${target file} | elog
+
+extracts the model definition (`emod`) and command (`ecom`) from a result HTML file, sends the model definition to the extracted command, which sends its output to `tee`, which echoes its input into the target file and the standard output stream, which is received by `elog`, which filters and echoes the log data of the command to the standard output stream.
+
+For further detail, refer to the source code and the example model definition and result HTML files included with Especia.
