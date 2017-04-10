@@ -4,6 +4,7 @@
 
 A summary of commands is listed in the tables below, where _{argument}_ denotes a mandatory argument, _{arguments}_ denotes a list of mandatory arguments, _[argument]_ denotes an optional argument, _[arguments]_ denotes a list of optional arguments, and _[...]_ denotes an optional part of the command line.
 
+**Table 1:** Commands
 <table>
 <tr align="left" valign="top">
 <th width="60%">Program name and usage</th>
@@ -54,10 +55,11 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <td>Merge separate flux and uncertainty data files</td>
 </tr>
 </table>
-   
+
+**Table 2:** Argument lists
 <table>
 <tr align="left" valign="top">
-<th width="25%">List of arguments</th>
+<th width="25%">Argument list</th>
 <th>Arguments</th>
 </tr>
 <tr>
@@ -71,6 +73,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 </tr>
 </table>
 
+**Table 3:** Arguments
 <table>
 <tr align="left" valign="top">
 <th width="25%">Argument</th>
