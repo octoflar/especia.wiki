@@ -4,7 +4,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 
 <table>
 <tr align="left" valign="top">
-<th width="65%">Program name and usage</th>
+<th width="60%">Program name and usage</th>
 <th>Purpose</th>
 </tr>
 <tr align="left" valign="top">
@@ -25,23 +25,23 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 </tr>
 <tr align="left" valign="top">
 <td><strong>ecom</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
-<td>Extract command</td>
+<td>Extract the command included with a result file</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>edat</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
-<td>Extract spectrum data</td>
+<td>Extract the section data included with a result file</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>elog</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
-<td>Extract log data</td>
+<td>Extract the log data included with a result file</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>emes</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
-<td>Extract status messages</td>
+<td>Extract the status messages included with a result file</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>emod</strong> &lt; {<em>result file</em>} [&gt; {<em>target file</em>}]</td>
-<td>Extract model definition</td>
+<td>Extract the model definition included with a result file</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>erun</strong> {<em>result file</em>} {<em>target file</em>} [<em>values</em>]</td>
