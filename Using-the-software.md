@@ -58,7 +58,7 @@ For now, refer to the model definition and result HTML files included with the d
 <td>Bla</td>
 <td><strong>erun</strong> {<em>result file</em>} {<em>target file</em>} [<em>cost function values</em>]</td>
 </tr>
-<tr align="left">
+<tr align="left" valign="top">
 <td>etee</td>
 <td>Bla</td>
 <td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [<strong>&gt;</strong> {<em>target data file</em>}]</td>
