@@ -2,7 +2,7 @@
 
 For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. 
 
-A summary is listed in the table below, where _{name}_ denotes a mandatory parameter, _{names}_ denotes a space-separated list of mandatory parameters, _[name]_ denotes an optional parameter, and _[...]_ denotes an optional component of a command.
+A summary is listed in the tables below, where _{name}_ denotes a mandatory parameter, _{names}_ denotes a space-separated list of mandatory parameters, _[name]_ denotes an optional parameter, and _[...]_ denotes an optional component of a command.
 
 <table>
 <tr align="left" valign="top">
@@ -52,5 +52,19 @@ A summary is listed in the table below, where _{name}_ denotes a mandatory param
 <tr align="left" valign="top">
 <td><strong>etee</strong> {<em>flux data file</em>} {<em>uncertainty data file</em>} [<em>skip</em>] [&gt; {<em>target file</em>}]</td>
 <td>Merge separate flux and uncertainty data</td>
+</tr>
+</table>
+
+<table>
+<tr align="left" valign="top">
+<th>List</th>
+<th>Components</th>
+</tr>
+<tr align="left" valign="top">
+<td>{<em>parameters</em>}</td>
+<td>{<em>random seed</em>} {<em>parent number</em>} {<em>population size</em>} {<em>initial global step size</em>} {<em>accuracy goal</em>} {<em>stop generation</em>} {<em>trace modulus</em>}</td>
+</tr>
+<td>{<em>values</em>}</td>
+<td>{<em>value of cost function for first section</em>} {<em>value of cost function for second section</em>} ... </td>
 </tr>
 </table>
