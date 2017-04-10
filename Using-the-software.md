@@ -57,8 +57,8 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
    
 <table>
 <tr align="left" valign="top">
-<th width="25%">List argument</th>
-<th>Element arguments</th>
+<th width="25%">List</th>
+<th>Arguments</th>
 </tr>
 <tr>
 <tr align="left" valign="top">
