@@ -1,6 +1,6 @@
 # Using the software
 
-A summary of commands is listed in the tables below, where _{argument}_ denotes a mandatory argument, _[argument]_ denotes an optional argument, and _[...]_ denotes an optional part of the command line.
+A summary of commands is listed in the tables below, where _{argument}_ denotes a mandatory argument, _{arguments}_ denotes a list of mandatory arguments, _[argument]_ denotes an optional argument, _[arguments]_ denotes a list of optional arguments, and _[...]_ denotes an optional part of the command line.
 
 <table>
 <tr align="left" valign="top">
