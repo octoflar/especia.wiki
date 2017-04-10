@@ -149,7 +149,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 </tr>
 </table>
 
-## Concatenation of commands
+## Command concatenation
 
 Commands sending `>` output to and receiving `<` input from standard streams may be concatenated `|` on the command line. For example
 
