@@ -150,7 +150,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 <tr align="left" valign="top">
 <td>[<em>lines to skip</em>]</td>
 <td>Unsigned integer</td>
-<td>The number of lines to skip at the beginning</td>
+<td>The number of lines to skip at the beginning of a source file</td>
 </tr>
 </table>
 
