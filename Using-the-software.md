@@ -64,7 +64,7 @@ A summary is listed in the tables below, where _{name}_ denotes a mandatory para
 <td>{<em>parameters</em>}</td>
 <td>{<em>random seed</em>} {<em>parent number</em>} {<em>population size</em>} {<em>initial global step size</em>} {<em>accuracy goal</em>} {<em>stop generation</em>} {<em>trace modulus</em>}</td>
 </tr>
-<td>{<em>values</em>}</td>
-<td>{<em>value of cost function for first section</em>} {<em>value of cost function for second section</em>} ... </td>
+<td>[<em>values</em>]</td>
+<td>[<em>value of section cost function</em>] [<em>value of section cost function</em>] ... </td>
 </tr>
 </table>
