@@ -65,77 +65,92 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 </tr>
 <tr>
 <td>[<em>values</em>]</td>
-<td>[<em>value of section cost function</em>] ... </td>
+<td>[<em>value of cost function</em>] ... </td>
 </tr>
 </table>
 
 <table>
 <tr align="left" valign="top">
 <th>Argument</th>
+<th>Type</th>
 <th>Description</th>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>random seed</em>}</td>
-<td>Bla</td>
+<td>Positive integer</td>
+<td>The seed of the random number generator</td>
 </tr>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>parent number</em>}</td>
-<td>Bla</td>
+<td>Positive integer</td>
+<td>The number of parents of the evolution strategy</td>
 </tr>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>population size</em>}</td>
-<td>Bla</td>
+<td>Positive integer</td>
+<td>The population size of the evolution strategy (at least twice the parent number)</td>
 </tr>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>initial global step size</em>}</td>
-<td>Bla</td>
+<td>Positive real</td>
+<td>The initial global step size of the evolution strategy</td>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>accuracy goal</em>}</td>
-<td>Bla</td>
+<td>Positive real</td>
+<td>The accuracy goal of the evolution strategy</td>
 </tr>
 </tr>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>stop generation</em>}</td>
-<td>Bla</td>
+<td>Positive integer</td>
+<td>The stop generation of the evolution strategy</td>
 </tr>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>trace modulus</em>}</td>
-<td>Bla</td>
+<td>Positive integer</td>
+<td>The trace modulus <em>m</em> (every <em>m</em>th generation is logged)</td>
 </tr>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>model file</em>}</td>
-<td>Bla</td>
+<td>Pathname</td>
+<td>The pathname of the model definition file</td>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>result file</em>}</td>
-<td>Bla</td>
+<td>Pathname</td>
+<td>The pathname of the HTML result file</td>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>target file</em>}</td>
-<td>Bla</td>
+<td>Pathname</td>
+<td>The pathname of the target file</td>
 </tr>
 <tr align="left" valign="top">
-<td>[<em>value of section cost function</em>]</td>
-<td>Bla</td>
+<td>[<em>value of cost function</em>]</td>
+<td>Real</td>
+<td>The value of the cost function for a section of spectroscopic data</td>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>flux data file</em>}</td>
-<td>Bla</td>
+<td>Pathname</td>
+<td>The pathname of the flux data file</td>
 </tr>
 <tr align="left" valign="top">
 <td>{<em>uncertainty data file</em>}</td>
-<td>Bla</td>
+<td>Pathname</td>
+<td>The pathname of the uncertainty data file</td>
 </tr>
 <tr align="left" valign="top">
 <td>[<em>lines to skip</em>]</td>
-<td>Bla</td>
+<td>Unsigned integer</td>
+<td>The number of lines to skip at the beginning</td>
 </tr>
 </table>
 
