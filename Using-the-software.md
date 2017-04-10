@@ -151,7 +151,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 
 ## Concatenation of commands
 
-Programs sending `>` output to and receiving `<` input from standard streams may be concatenated `|` on the command line. For example
+Commands sending `>` output to and receiving `<` input from standard streams may be concatenated `|` on the command line. For example
 
     emod < {result file} | $(ecom < {result file}) | tee {target file} | elog
 
