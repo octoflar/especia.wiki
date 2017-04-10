@@ -90,7 +90,7 @@ A summary of commands is listed in the tables below, where _{name}_ denotes a ma
 <tr align="left" valign="top">
 <td>{<em>population size</em>}</td>
 <td>Positive integer</td>
-<td>The population size of the evolution strategy (at least twice the parent number)</td>
+<td>The population size of the evolution strategy (must be twice the parent number or greater)</td>
 </tr>
 </tr>
 <tr align="left" valign="top">
