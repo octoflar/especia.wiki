@@ -57,7 +57,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
    
 <table>
 <tr align="left" valign="top">
-<th width="25%">List</th>
+<th width="25%">List of arguments</th>
 <th>Arguments</th>
 </tr>
 <tr>
