@@ -1,6 +1,6 @@
 # Using the software
 
-For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia.
+For now, refer to the model definition and result HTML files included with the documentation and test resources of Especia. A summary is listed below.
 
 <table>
 <tr align="left" valign="top">
@@ -9,19 +9,19 @@ For now, refer to the model definition and result HTML files included with the d
 </tr>
 <tr align="left" valign="top">
 <td><strong>especia</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
-<td>Bla</td>
+<td>Many-multiplet inversion</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especid</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
-<td>Bla</td>
+<td>Doppler profile inversion</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especiv</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
-<td>Bla</td>
+<td>Voigt profile inversion (pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>especix</strong> {<em>parameters</em>} <strong>&lt;</strong> {<em>model file</em>} [<strong>&gt;</strong> {<em>result file</em>}]</td>
-<td>Bla</td>
+<td>Voigt profile inversion (extended pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
 <td><strong>ecom</strong> <strong>&lt;</strong> {<em>result file</em>} [<strong>&gt;</strong> {<em>target file</em>}]</td>
