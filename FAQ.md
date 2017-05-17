@@ -4,12 +4,12 @@
 
 To acknowledge the use of Especia, please cite:
 
-Quast, Ralf (2016): *Evolutionary spectrum inversion and analysis (Especia).* figshare.
-<https://dx.doi.org/10.6084/m9.figshare.4167999.v14>.
+Quast, Ralf (2016): *Evolutionary spectrum inversion and analysis (Especia).*
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.580346.svg)](https://doi.org/10.5281/zenodo.580346)
 
 Quast, Ralf; Baade, Robert; Reimers, Dieter (2005): *Evolution strategies applied to the problem of line profile decomposition in QSO spectra.*
 Astronomy and Astrophysics 431 (3) 1167.
-<http://dx.doi.org/10.1051/0004-6361:20041601>.
+[DOI 10.1051/0004-6361:20041601](http://dx.doi.org/10.1051/0004-6361:20041601).
 
 ## Q: How do I uninstall Especia?
 
