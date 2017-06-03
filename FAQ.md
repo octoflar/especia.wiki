@@ -4,7 +4,7 @@
 
 To acknowledge the use of Especia, please cite:
 
-Quast, Ralf (2016): *Evolutionary spectrum inversion and analysis (Especia)* [Data set]. Zenodo. [DOI 10.5281/zenodo.785071](https://doi.org/10.5281/zenodo.785071).
+Quast, Ralf (2016): *Evolutionary spectrum inversion and analysis (Especia)*. Zenodo. [DOI 10.5281/zenodo.785071](https://doi.org/10.5281/zenodo.785071).
 
 Quast, Ralf; Baade, Robert; Reimers, Dieter (2005): *Evolution strategies applied to the problem of line profile decomposition in QSO spectra.*
 Astronomy and Astrophysics 431 (3) 1167.
