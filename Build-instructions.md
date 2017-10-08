@@ -17,25 +17,25 @@ Test project /github/especia/cmake-build-release
     Start 1: integrator_test
 1/7 Test #1: integrator_test ..................   Passed    0.01 sec
     Start 2: optimizer_test
-2/7 Test #2: optimizer_test ...................   Passed    1.64 sec
+2/7 Test #2: optimizer_test ...................   Passed    1.69 sec
     Start 3: profiles_test
-3/7 Test #3: profiles_test ....................   Passed    0.00 sec
+3/7 Test #3: profiles_test ....................   Passed    0.01 sec
     Start 4: especid_test
-4/7 Test #4: especid_test .....................   Passed    1.15 sec
+4/7 Test #4: especid_test .....................   Passed    1.22 sec
     Start 5: especiv_test
-5/7 Test #5: especiv_test .....................   Passed   33.45 sec
+5/7 Test #5: especiv_test .....................   Passed   34.98 sec
     Start 6: especix_test
-6/7 Test #6: especix_test .....................   Passed   76.26 sec
+6/7 Test #6: especix_test .....................   Passed   83.74 sec
     Start 7: especia_test
-7/7 Test #7: especia_test .....................   Passed  358.71 sec
+7/7 Test #7: especia_test .....................   Passed  322.85 sec
 
 100% tests passed, 0 tests failed out of 7
 
 Label Time Summary:
-system    = 469.57 sec (4 tests)
-unit      =   1.65 sec (3 tests)
+system    = 442.78 sec (4 tests)
+unit      =   1.70 sec (3 tests)
 
-Total Test time (real) = 471.23 sec
+Total Test time (real) = 444.50 sec
 ```
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
