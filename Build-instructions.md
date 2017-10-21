@@ -38,9 +38,7 @@ unit      =   1.70 sec (3 tests)
 Total Test time (real) = 444.50 sec
 ```
 
-Failures can occur because computer architectures and software compilers differ in numerics, which may lead to significantly different random paths through the search space. Your build does definitely not run right, if any of tests 1-3 or all of tests 4-7 fail.
-
-The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
+Failures may occur because computer architectures and software compilers differ in numerics. Your build does definitely not run right, if any of tests 1-3 or all of tests 4-7 fail. The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
 
 To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory. You may move them, however, to any other location.
 
