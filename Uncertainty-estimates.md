@@ -8,4 +8,4 @@ Even though the rescaling is computed accurately, the covariance matrix calculat
 
 [![Covariance matrix adaption in evolution strategies](https://github.com/octoflar/especia/wiki/resources/cma-preview.gif)](https://doi.org/10.5281/zenodo.580344)
 
-The figure [Covariance matrix adaption in evolution strategies](https://doi.org/10.5281/zenodo.580344) illustrates how the CMA evolution strategy approaches the inverse Hessian of an objective function.
+The animated figure above illustrates how the CMA evolution strategy approaches the inverse Hessian of an objective function.
