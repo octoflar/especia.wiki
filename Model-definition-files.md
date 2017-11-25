@@ -18,7 +18,7 @@ Voigt profile functions are required to model extragalactic and interstellar abs
 
 [![Curve of growth](https://zenodo.org/record/580342/files/lya.gif)](https://doi.org/10.5281/zenodo.580342)
 
-[The curve of growth](https://doi.org/10.5281/zenodo.580342) illustrates the dependence of the Voigt profile on the particle column number density. When no damping wings are present, i.e on the linear part of the curve of growth, the absorption is well described by a Doppler profile, which is much cheaper to calculate.
+[The curve of growth](https://doi.org/10.5281/zenodo.580342) above illustrates the dependence of the Voigt profile on the particle column number density. When no damping wings are present, i.e on the linear part of the curve of growth, the absorption is well described by a Doppler profile, which is much cheaper to calculate.
 
 ## Doppler profiles
 
