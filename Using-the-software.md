@@ -52,7 +52,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <td>Run the command included with a result file</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>etee</strong> {flux file} {uncertainty file} [lines to skip] [&gt; {target file}]</td>
+<td><strong>eeet</strong> {flux file} {uncertainty file} [lines to skip] [&gt; {target file}]</td>
 <td>Merge separate flux and uncertainty data files</td>
 </tr>
 </table>
