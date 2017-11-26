@@ -75,6 +75,8 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 </tr>
 </table>
 
+*Note that the population size must be twice the parent number or greater. No error message is given, if it is not, however.*
+
 ##### Table 3: Arguments
 
 <table>
