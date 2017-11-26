@@ -47,7 +47,7 @@ To complete the build and install process type `make install`. All executable fi
     mkdir cmake-build-release
     cd cmake-build-release
     cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=any/other/location ..
-    make all test install
+    make install
 
 To uninstall Especia type:
 
