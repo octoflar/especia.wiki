@@ -49,7 +49,11 @@ To complete the build and install process type `make install`. All executable fi
     cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=any/other/location ..
     make all test install
 
-To uninstall Especia type `make uninstall`. Mac OS developers might want to create an [Xcode](https://developer.apple.com/xcode/) project. To create the Xcode project `cd` into the Especia root directory and type: 
+To uninstall Especia type:
+
+    make uninstall
+
+Mac OS developers might want to create an [Xcode](https://developer.apple.com/xcode/) project. To create the Xcode project `cd` into the Especia root directory and type: 
 
     mkdir xcode-build
     cd xcode-build
