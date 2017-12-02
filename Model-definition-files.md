@@ -1,6 +1,6 @@
 # Modelling
 
-Spectroscopic data are modelled as a superposition of certain basis profile functions, which is convoluted with the instrumental line spread function, and multiplied with a smooth background continuum modelled by a linear combination of Legendre basis polynomials. Data and models are typically like those illustrated in the figure below.
+Spectroscopic data are modelled as a superposition of certain basis profile functions, which is convoluted with the instrumental line spread function, and multiplied with a smooth background continuum modelled by a linear combination of Legendre basis polynomials. The figure below illustrates how data (red dots) and models (blue curve) typically look like.
 
 [![Evolution strategies applied to the problem of line profile decomposition in QSO spectra](https://github.com/octoflar/especia/wiki/resources/fit-preview.gif)](https://doi.org/10.5281/zenodo.580345)
 
