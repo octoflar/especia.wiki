@@ -17,25 +17,25 @@ Test project /github/especia/cmake-build-release
     Start 1: integrator_test
 1/7 Test #1: integrator_test ..................   Passed    0.01 sec
     Start 2: optimizer_test
-2/7 Test #2: optimizer_test ...................   Passed    1.69 sec
+2/7 Test #2: optimizer_test ...................   Passed    1.82 sec
     Start 3: profiles_test
-3/7 Test #3: profiles_test ....................   Passed    0.01 sec
+3/7 Test #3: profiles_test ....................   Passed    0.00 sec
     Start 4: especid_test
-4/7 Test #4: especid_test .....................   Passed    1.22 sec
+4/7 Test #4: especid_test .....................   Passed    1.17 sec
     Start 5: especiv_test
-5/7 Test #5: especiv_test .....................   Passed   34.98 sec
+5/7 Test #5: especiv_test .....................   Passed   34.97 sec
     Start 6: especix_test
-6/7 Test #6: especix_test .....................   Passed   83.74 sec
+6/7 Test #6: especix_test .....................   Passed   84.49 sec
     Start 7: especia_test
-7/7 Test #7: especia_test .....................   Passed  322.85 sec
+7/7 Test #7: especia_test .....................   Passed  307.45 sec
 
 100% tests passed, 0 tests failed out of 7
 
 Label Time Summary:
-system    = 442.78 sec (4 tests)
-unit      =   1.70 sec (3 tests)
+system    = 428.08 sec (4 tests)
+unit      =   1.83 sec (3 tests)
 
-Total Test time (real) = 444.50 sec
+Total Test time (real) = 429.92 sec
 ```
 
 Failures may occur because computer architectures, libraries, and software compilers can differ in numerics. Your build does definitely not run right, if any of tests 1-3 or all of tests 4-7 fail.
