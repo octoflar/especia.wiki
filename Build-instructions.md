@@ -13,33 +13,33 @@ Your build runs fine, if the lines printed to the console read like:
 
 ```
 Running tests...
-Test project /github/especia/cmake-build-release
+Test project /Users/ralf/Developer/github/especia/cmake-build-release
     Start 1: integrator_test
 1/7 Test #1: integrator_test ..................   Passed    0.01 sec
     Start 2: optimizer_test
-2/7 Test #2: optimizer_test ...................   Passed    1.77 sec
+2/7 Test #2: optimizer_test ...................   Passed    1.82 sec
     Start 3: profiles_test
 3/7 Test #3: profiles_test ....................   Passed    0.00 sec
     Start 4: especid_test
-4/7 Test #4: especid_test .....................   Passed    1.13 sec
+4/7 Test #4: especid_test .....................   Passed    1.16 sec
     Start 5: especiv_test
-5/7 Test #5: especiv_test .....................   Passed   34.29 sec
+5/7 Test #5: especiv_test .....................   Passed   35.18 sec
     Start 6: especix_test
-6/7 Test #6: especix_test .....................   Passed   83.07 sec
+6/7 Test #6: especix_test .....................   Passed   83.27 sec
     Start 7: especia_test
-7/7 Test #7: especia_test .....................   Passed  327.48 sec
+7/7 Test #7: especia_test .....................   Passed  333.95 sec
 
 100% tests passed, 0 tests failed out of 7
 
 Label Time Summary:
-integration    =   1.13 sec (1 test)
-system         = 444.84 sec (3 tests)
-unit           =   1.78 sec (3 tests)
+sanity    =   1.16 sec (1 test)
+stress    = 452.40 sec (3 tests)
+unit      =   1.83 sec (3 tests)
 
-Total Test time (real) = 447.77 sec
+Total Test time (real) = 455.41 sec
 ```
 
-Failures may occur because computer architectures, libraries, and software compilers can differ in numerics. Your build does definitely not run right, if any of tests 1-3 or all of tests 4-7 fail.
+Failures may occur because computer architectures, libraries, and software compilers can differ in numerics. Your build does definitely not run right, if any of tests 1-4 fails.
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
 
