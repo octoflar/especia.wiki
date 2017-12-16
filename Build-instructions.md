@@ -14,32 +14,34 @@ Your build runs fine, if the lines printed to the console read like:
 ```
 Running tests...
 Test project /github/especia/cmake-build-release
-    Start 1: integrator_test
-1/7 Test #1: integrator_test ..................   Passed    0.01 sec
-    Start 2: optimizer_test
-2/7 Test #2: optimizer_test ...................   Passed    1.78 sec
-    Start 3: profiles_test
-3/7 Test #3: profiles_test ....................   Passed    0.00 sec
-    Start 4: especid_test
-4/7 Test #4: especid_test .....................   Passed    1.14 sec
-    Start 5: especiv_test
-5/7 Test #5: especiv_test .....................   Passed   34.98 sec
-    Start 6: especix_test
-6/7 Test #6: especix_test .....................   Passed   83.43 sec
-    Start 7: especia_test
-7/7 Test #7: especia_test .....................   Passed  327.25 sec
+    Start 1: decompose_test
+1/8 Test #1: decompose_test ...................   Passed    0.01 sec
+    Start 2: integrator_test
+2/8 Test #2: integrator_test ..................   Passed    0.00 sec
+    Start 3: optimizer_test
+3/8 Test #3: optimizer_test ...................   Passed    1.88 sec
+    Start 4: profiles_test
+4/8 Test #4: profiles_test ....................   Passed    0.01 sec
+    Start 5: especid_test
+5/8 Test #5: especid_test .....................   Passed    1.21 sec
+    Start 6: especiv_test
+6/8 Test #6: especiv_test .....................   Passed   35.23 sec
+    Start 7: especix_test
+7/8 Test #7: especix_test .....................   Passed   83.90 sec
+    Start 8: especia_test
+8/8 Test #8: especia_test .....................   Passed  326.06 sec
 
-100% tests passed, 0 tests failed out of 7
+100% tests passed, 0 tests failed out of 8
 
 Label Time Summary:
-sanity    =   1.14 sec (1 test)
-stress    = 445.66 sec (3 tests)
-unit      =   1.79 sec (3 tests)
+sanity    =   1.21 sec (1 test)
+stress    = 445.18 sec (3 tests)
+unit      =   1.89 sec (4 tests)
 
-Total Test time (real) = 448.60 sec
+Total Test time (real) = 448.29 sec
 ```
 
-Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. Your build does definitely not run right, if any of tests 1-4 fails.
+Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. Your build does definitely not run right, if any of tests 1-5 fails.
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
 
