@@ -41,7 +41,7 @@ unit      =   1.89 sec (4 tests)
 Total Test time (real) = 448.29 sec
 ```
 
-Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. You may ignore failures of tests 6-8, but your build does definitely not run right, if any of tests 1-5 fails.
+Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. You may ignore failures of tests 6-8. Your build does definitely not run right, however, if any of tests 1-5 fails.
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
 
