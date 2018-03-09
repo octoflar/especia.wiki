@@ -24,7 +24,7 @@ Further developments to allow the use of custom LSFs necessary for instruments l
 
 Tests with simulated data show that Especia models unresolved narrow lines of half the width of the instrumental line spread function reasonably well, if your spectrum data are fourfold oversampled or more. Especia will not obtain much information from lines narrower than half the width of the instrumental function, irrespective of the oversampling rate.
 
-The line broadening velocity and column density parameters of optically thick unresolved narrow lines typically exhibit relatively large uncertainties.
+The line broadening velocity and column density parameters of optically thick unresolved narrow lines will typically exhibit relatively large uncertainties.
 
 ## Q: Where are the executable files installed?
 
