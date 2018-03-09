@@ -16,7 +16,7 @@ By default `make install` installs into `$HOME/bin`. Read the `install_manifest.
 
 ## Q: How does Especia model the instrument function?
 
-The generic instrument line spread function (LSF) is modelled by a Gaussian, which is truncated at four half widths at half maximum (4 HWHM) at a level of 10E-5. The instrument convolution is piecewise integrated by parts (where the error function comes into play).
+The generic instrument line spread function (LSF) is modelled by a Gaussian, which is truncated at four half widths at half maximum (4 HWHM). The instrument convolution is piecewise integrated by parts.
 
 Further developments to allow the use of custom LSFs necessary for instruments like Hubble's [Cosmic Origins Spectrograph](https://en.wikipedia.org/wiki/Cosmic_Origins_Spectrograph) are planned.  
 
