@@ -6,6 +6,6 @@ The rescaling is derived from the curvature of the cost function (at its minimum
 
 Even though the rescaling is computed accurately, the covariance matrix calculated within the CMA evolution strategy is an approximation of the inverse Hessian of the cost function (at its minimum). In consequence, Especias's uncertainty and covariance estimates are approximations, too.
 
-[![Covariance matrix adaption in evolution strategies](https://github.com/octoflar/especia/wiki/resources/cma-preview.gif)](https://doi.org/10.5281/zenodo.580344)
+[![Covariance matrix adaption in evolution strategies](https://github.com/octoflar/especia/wiki/resources/cma-preview.gif)](https://doi.org/10.5281/zenodo.784203)
 
 The figure above illustrates how the CMA evolution strategy approaches the inverse Hessian of an objective function.
