@@ -2,7 +2,7 @@
 
 Spectroscopic data are modelled as a superposition of certain basis profile functions, which is convoluted with the instrumental line spread function, and multiplied with a smooth background continuum modelled by a linear combination of Legendre basis polynomials. The figure below illustrates how data (red dots) and models (blue curve) typically look like.
 
-[![Evolution strategies applied to the problem of line profile decomposition in QSO spectra](https://github.com/octoflar/especia/wiki/resources/fit-preview.gif)](https://doi.org/10.5281/zenodo.580345)
+[![Evolution strategies applied to the problem of line profile decomposition in QSO spectra](https://github.com/octoflar/especia/wiki/resources/fit-preview.gif)](https://doi.org/10.5281/zenodo.785424)
 
 Especia offers three different parameterisations (termed *flavours*) to model an absorption line: the Voigt profile function, the Doppler profile function, and a Doppler profile function parameterised to infer a tenable variation of the fine-structure constant. *All basis profile functions used in a model must be of the same flavour.*
 
