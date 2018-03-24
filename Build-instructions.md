@@ -15,30 +15,32 @@ Your build runs fine, if the lines printed to the console read like:
 Running tests...
 Test project /github/especia/cmake-build-release
     Start 1: decompose_test
-1/8 Test #1: decompose_test ...................   Passed    0.01 sec
+1/9 Test #1: decompose_test ...................   Passed    0.01 sec
     Start 2: integrator_test
-2/8 Test #2: integrator_test ..................   Passed    0.00 sec
+2/9 Test #2: integrator_test ..................   Passed    0.01 sec
     Start 3: optimizer_test
-3/8 Test #3: optimizer_test ...................   Passed    1.88 sec
+3/9 Test #3: optimizer_test ...................   Passed    1.88 sec
     Start 4: profiles_test
-4/8 Test #4: profiles_test ....................   Passed    0.01 sec
+4/9 Test #4: profiles_test ....................   Passed    0.01 sec
     Start 5: especid_test
-5/8 Test #5: especid_test .....................   Passed    1.21 sec
+5/9 Test #5: especid_test .....................   Passed    1.19 sec
     Start 6: especiv_test
-6/8 Test #6: especiv_test .....................   Passed   35.23 sec
+6/9 Test #6: especiv_test .....................   Passed   35.09 sec
     Start 7: especix_test
-7/8 Test #7: especix_test .....................   Passed   83.90 sec
+7/9 Test #7: especix_test .....................   Passed   84.13 sec
     Start 8: especia_test
-8/8 Test #8: especia_test .....................   Passed  326.06 sec
+8/9 Test #8: especia_test .....................   Passed  323.51 sec
+    Start 9: supersampling_test
+9/9 Test #9: supersampling_test ...............   Passed    0.16 sec
 
-100% tests passed, 0 tests failed out of 8
+100% tests passed, 0 tests failed out of 9
 
 Label Time Summary:
-sanity    =   1.21 sec (1 test)
-stress    = 445.18 sec (3 tests)
-unit      =   1.89 sec (4 tests)
+sanity    =   1.35 sec (2 tests)
+stress    = 442.74 sec (3 tests)
+unit      =   1.90 sec (4 tests)
 
-Total Test time (real) = 448.29 sec
+Total Test time (real) = 446.00 sec
 ```
 
 Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. You may ignore failures of tests 6-8. Your build does definitely not run right, however, if any of tests 1-5 fails.
