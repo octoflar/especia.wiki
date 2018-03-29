@@ -1,4 +1,4 @@
-# Welcome to the especia wiki!
+# Welcome to the Especia wiki!
 
 The Especia file set enables you to fit multiple Voigt profiles to spectroscopic data. If you don’t want to do this, read no further.
 
