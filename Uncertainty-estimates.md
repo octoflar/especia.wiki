@@ -2,7 +2,7 @@
 
 The uncertainties of model parameters are derived from the scaled diagonal elements of the covariance matrix calculated by the CMA evolution strategy.
 
-The rescaling is derived from the curvature of the cost function (at its minimum) along the line of least variance: the smallest eigenvalue of the rescaled covariance matrix is equal to the radius of the osculating circle of the cost function (at its minimum) along the direction of least variance.
+The rescaling is derived from the curvature of the cost function (at its minimum) along the line of maximum variance: the maximum eigenvalue of the rescaled covariance matrix is equal to the radius of the osculating circle of the cost function (at its minimum) along the direction of maximum variance.
 
 Even though the rescaling is computed accurately, the covariance matrix calculated within the CMA evolution strategy is an approximation of the inverse Hessian of the cost function (at its minimum). In consequence, Especias's uncertainty and covariance estimates are approximations, too.
 
