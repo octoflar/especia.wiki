@@ -13,37 +13,37 @@ Your build runs fine, if the lines printed to the console read like:
 
 ```
 Running tests...
-Test project /Users/ralf/Developer/github/especia/cmake-build-release
+Test project /Users/ralf/Developer/github/especia/cmake-build
     Start 1: decompose_test
 1/9 Test #1: decompose_test ...................   Passed    0.01 sec
     Start 2: integrator_test
-2/9 Test #2: integrator_test ..................   Passed    0.01 sec
+2/9 Test #2: integrator_test ..................   Passed    0.00 sec
     Start 3: optimizer_test
-3/9 Test #3: optimizer_test ...................   Passed    1.14 sec
+3/9 Test #3: optimizer_test ...................   Passed    1.01 sec
     Start 4: profiles_test
-4/9 Test #4: profiles_test ....................   Passed    0.01 sec
-    Start 5: especid_test
-5/9 Test #5: especid_test .....................   Passed    0.84 sec
-    Start 6: especiv_test
-6/9 Test #6: especiv_test .....................   Passed   17.59 sec
-    Start 7: especix_test
-7/9 Test #7: especix_test .....................   Passed   40.55 sec
-    Start 8: especia_test
-8/9 Test #8: especia_test .....................   Passed  174.13 sec
-    Start 9: supersampling_test
-9/9 Test #9: supersampling_test ...............   Passed    0.23 sec
+4/9 Test #4: profiles_test ....................   Passed    0.00 sec
+    Start 5: supersampling_test
+5/9 Test #5: supersampling_test ...............   Passed    0.12 sec
+    Start 6: especid_test
+6/9 Test #6: especid_test .....................   Passed    0.67 sec
+    Start 7: especiv_test
+7/9 Test #7: especiv_test .....................   Passed   15.54 sec
+    Start 8: especix_test
+8/9 Test #8: especix_test .....................   Passed   41.93 sec
+    Start 9: especia_test
+9/9 Test #9: especia_test .....................   Passed  190.89 sec
 
 100% tests passed, 0 tests failed out of 9
 
 Label Time Summary:
-sanity    =   1.06 sec*proc (2 tests)
-stress    = 232.27 sec*proc (3 tests)
-unit      =   1.16 sec*proc (4 tests)
+performance    = 249.03 sec*proc (4 tests)
+sanity         =   0.12 sec*proc (1 test)
+unit           =   1.02 sec*proc (4 tests)
 
-Total Test time (real) = 234.51 sec
+Total Test time (real) = 250.18 sec
 ```
 
-Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. You may ignore failures of tests 6-8. Your build does definitely not run right, however, if any of tests 1-5 fails.
+Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. You may ignore failures of the performance tests 6-9. Your build does definitely not run right, however, if any of the unit and sanity tests 1-5 fails.
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
 
