@@ -13,7 +13,7 @@ Your build runs fine, if the lines printed to the console read like:
 
 ```
 Running tests...
-Test project /Users/ralf/Developer/github/especia/cmake-build
+Test project /github/especia/cmake-build
     Start 1: decompose_test
 1/9 Test #1: decompose_test ...................   Passed    0.01 sec
     Start 2: integrator_test
