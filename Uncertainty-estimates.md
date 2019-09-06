@@ -1,11 +1,11 @@
 # Uncertainty estimates
 
-The uncertainties of model parameters are derived from the scaled diagonal elements of the covariance matrix calculated by the CMA evolution strategy.
+The uncertainties of model parameters are derived from the scaled diagonal elements of the mutation distribution's covariance matrix, which is calculated by the CMA evolution strategy.
 
 The rescaling is derived from the curvature of the cost function (at its minimum) along the line of maximum variance: the maximum eigenvalue of the rescaled covariance matrix is equal to the radius of the osculating circle of the cost function (at its minimum) along the direction of maximum variance.
 
-Even though the rescaling is computed accurately, the covariance matrix calculated within the CMA evolution strategy is an approximation of the inverse Hessian of the cost function (at its minimum). In consequence, Especias's uncertainty and covariance estimates are approximations, too.
+Even though the rescaling is computed accurately, the mutation distribution's covariance matrix is an *approximation* to the inverse Hessian of the cost function at its minimum. In consequence, Especia's uncertainty estimates are approximations, too.
 
 [![Covariance matrix adaption in evolution strategies](https://github.com/octoflar/especia/wiki/resources/cma-preview.gif)](https://doi.org/10.5281/zenodo.784203)
 
-The figure above illustrates how the CMA evolution strategy approaches the inverse Hessian of an objective function.
+The figure above illustrates how the initially symmetric mutation distribution of the CMA evolution strategy adapts to the elongated curvature of an objective function.
