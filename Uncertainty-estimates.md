@@ -4,7 +4,7 @@ The uncertainties of model parameters are derived from the scaled diagonal eleme
 
 The rescaling is derived from the curvature of the cost function (at its minimum) along the line of maximum variance: the maximum eigenvalue of the rescaled covariance matrix is equal to the radius of the osculating circle of the cost function (at its minimum) along the direction of maximum variance.
 
-Though the rescaling is computed accurately, the mutation distribution's covariance matrix is an *approximation* to the inverse Hessian of the cost function at its minimum. In consequence, Especia's uncertainty estimates are approximations, too. While computed internally, the error covariance matrix of model parameters is not included with Especia's output.
+Though the rescaling is computed accurately, the mutation distribution's covariance matrix is an *approximation* to the inverse Hessian of the cost function at its minimum. In consequence, Especia's uncertainty estimates are approximations, too. While computed internally, the error covariance matrix of model parameters is not included with Especia's output yet.
 
 [![Covariance matrix adaption in evolution strategies](https://github.com/octoflar/especia/wiki/resources/cma-preview.gif)](https://doi.org/10.5281/zenodo.784203)
 
