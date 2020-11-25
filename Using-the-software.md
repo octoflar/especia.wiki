@@ -87,7 +87,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 </tr>
 <tr align="left" valign="top">
 <td>{random seed}</td>
-<td>Positive integer</td>
+<td>Positive integer (up to 64 bits)</td>
 <td>The seed of the random number generator</td>
 </tr>
 <tr align="left" valign="top">

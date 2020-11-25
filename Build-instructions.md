@@ -13,33 +13,35 @@ Your build runs fine, if the lines printed to the console read like:
 
 ```
 Running tests...
-Test project /Users/ralf/Developer/github/especia/cmake-build
-    Start 1: decompose_test
-1/9 Test #1: decompose_test ...................   Passed    0.32 sec
-    Start 2: integrator_test
-2/9 Test #2: integrator_test ..................   Passed    0.16 sec
-    Start 3: optimizer_test
-3/9 Test #3: optimizer_test ...................   Passed    1.18 sec
-    Start 4: profiles_test
-4/9 Test #4: profiles_test ....................   Passed    0.16 sec
-    Start 5: supersampling_test
-5/9 Test #5: supersampling_test ...............   Passed    0.76 sec
-    Start 6: especid_test
-6/9 Test #6: especid_test .....................   Passed    0.79 sec
-    Start 7: especiv_test
-7/9 Test #7: especiv_test .....................   Passed   17.96 sec
-    Start 8: especix_test
-8/9 Test #8: especix_test .....................   Passed   46.27 sec
-    Start 9: especia_test
-9/9 Test #9: especia_test .....................   Passed  319.01 sec
+Test project /Users/ralf/Developer/github/especia/cmake-build-release
+      Start  1: decompose_test
+ 1/10 Test  #1: decompose_test ...................   Passed    0.31 sec
+      Start  2: integrator_test
+ 2/10 Test  #2: integrator_test ..................   Passed    0.17 sec
+      Start  3: optimizer_test
+ 3/10 Test  #3: optimizer_test ...................   Passed    1.28 sec
+      Start  4: profiles_test
+ 4/10 Test  #4: profiles_test ....................   Passed    0.17 sec
+      Start  5: rng_test
+ 5/10 Test  #5: rng_test .........................   Passed    0.17 sec
+      Start  6: supersampling_test
+ 6/10 Test  #6: supersampling_test ...............   Passed    0.82 sec
+      Start  7: especid_test
+ 7/10 Test  #7: especid_test .....................   Passed    0.77 sec
+      Start  8: especiv_test
+ 8/10 Test  #8: especiv_test .....................   Passed   16.20 sec
+      Start  9: especix_test
+ 9/10 Test  #9: especix_test .....................   Passed   46.82 sec
+      Start 10: especia_test
+10/10 Test #10: especia_test .....................   Passed  213.93 sec
 
-100% tests passed, 0 tests failed out of 9
+100% tests passed, 0 tests failed out of 10
 
 Label Time Summary:
-performance    = 384.80 sec*proc (5 tests)
-unit           =   1.83 sec*proc (4 tests)
+performance    = 278.54 sec*proc (5 tests)
+unit           =   2.09 sec*proc (5 tests)
 
-Total Test time (real) = 386.64 sec
+Total Test time (real) = 280.64 sec
 ```
 
 Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. You may ignore failures of the performance tests 5-9. Your build does definitely not run right, however, if any of the unit tests 1-4 fails.
