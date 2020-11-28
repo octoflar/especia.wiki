@@ -9,42 +9,42 @@ To build and test the Especia software `cd` into the project root directory and 
     cmake -DCMAKE_BUILD_TYPE=Release ..
     make all test
 
-Your build runs fine, if the lines printed to the console read like:
+The lines printed to the console read like:
 
 ```
 Running tests...
 Test project /Users/ralf/Developer/github/especia/cmake-build-release
       Start  1: decompose_test
- 1/10 Test  #1: decompose_test ...................   Passed    0.31 sec
+ 1/10 Test  #1: decompose_test ...................   Passed    0.30 sec
       Start  2: integrator_test
  2/10 Test  #2: integrator_test ..................   Passed    0.17 sec
       Start  3: optimizer_test
- 3/10 Test  #3: optimizer_test ...................   Passed    1.28 sec
+ 3/10 Test  #3: optimizer_test ...................   Passed    1.24 sec
       Start  4: profiles_test
  4/10 Test  #4: profiles_test ....................   Passed    0.17 sec
       Start  5: rng_test
- 5/10 Test  #5: rng_test .........................   Passed    0.17 sec
-      Start  6: supersampling_test
- 6/10 Test  #6: supersampling_test ...............   Passed    0.82 sec
+ 5/10 Test  #5: rng_test .........................   Passed    0.21 sec
+      Start  6: sampling_test
+ 6/10 Test  #6: sampling_test ....................   Passed    0.92 sec
       Start  7: especid_test
- 7/10 Test  #7: especid_test .....................   Passed    0.77 sec
+ 7/10 Test  #7: especid_test .....................   Passed    0.76 sec
       Start  8: especiv_test
- 8/10 Test  #8: especiv_test .....................   Passed   16.20 sec
+ 8/10 Test  #8: especiv_test .....................   Passed   17.98 sec
       Start  9: especix_test
- 9/10 Test  #9: especix_test .....................   Passed   46.82 sec
+ 9/10 Test  #9: especix_test .....................   Passed   44.24 sec
       Start 10: especia_test
-10/10 Test #10: especia_test .....................   Passed  213.93 sec
+10/10 Test #10: especia_test .....................   Passed  202.63 sec
 
 100% tests passed, 0 tests failed out of 10
 
 Label Time Summary:
-performance    = 278.54 sec*proc (5 tests)
-unit           =   2.09 sec*proc (5 tests)
+performance    = 266.53 sec*proc (5 tests)
+unit           =   2.08 sec*proc (5 tests)
 
-Total Test time (real) = 280.64 sec
+Total Test time (real) = 268.62 sec
 ```
 
-Failures may occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. You may ignore failures of the performance tests 5-9. Your build does definitely not run right, however, if any of the unit tests 1-4 fails.
+Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. Performance tests 6 and 7 are usually passed. You may ignore failures of performance tests 8-10. Your build does definitely not run right, however, if any of the unit tests 1-5 fails. 
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
 
