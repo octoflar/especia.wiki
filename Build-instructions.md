@@ -44,7 +44,7 @@ unit           =   2.08 sec*proc (5 tests)
 Total Test time (real) = 268.62 sec
 ```
 
-Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. Performance tests 6 and 7 are usually passed. You may ignore failures of performance tests 8-10. Your build does definitely not run right, however, if any of the unit tests 1-5 fails. 
+Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. Integration tests 6 and 7 are usually passed. You may ignore failures of performance tests 8-10. Your build does definitely not run right, however, if any of the unit tests 1-5 fails. 
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
 
