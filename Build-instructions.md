@@ -15,34 +15,34 @@ The lines printed to the console read like:
 Running tests...
 Test project /Users/ralf/Developer/github/especia/cmake-build-release
       Start  1: decompose_test
- 1/10 Test  #1: decompose_test ...................   Passed    0.00 sec
+ 1/10 Test  #1: decompose_test ...................   Passed    0.27 sec
       Start  2: integrator_test
- 2/10 Test  #2: integrator_test ..................   Passed    0.00 sec
+ 2/10 Test  #2: integrator_test ..................   Passed    0.27 sec
       Start  3: optimizer_test
- 3/10 Test  #3: optimizer_test ...................   Passed    1.17 sec
+ 3/10 Test  #3: optimizer_test ...................   Passed    0.76 sec
       Start  4: profiles_test
- 4/10 Test  #4: profiles_test ....................   Passed    0.00 sec
+ 4/10 Test  #4: profiles_test ....................   Passed    0.28 sec
       Start  5: random_test
- 5/10 Test  #5: random_test ......................   Passed    0.00 sec
+ 5/10 Test  #5: random_test ......................   Passed    0.27 sec
       Start  6: doublet_test
- 6/10 Test  #6: doublet_test .....................   Passed    0.13 sec
+ 6/10 Test  #6: doublet_test .....................   Passed    1.31 sec
       Start  7: especid_test
- 7/10 Test  #7: especid_test .....................   Passed    0.77 sec
+ 7/10 Test  #7: especid_test .....................   Passed    0.37 sec
       Start  8: especiv_test
- 8/10 Test  #8: especiv_test .....................   Passed   17.81 sec
+ 8/10 Test  #8: especiv_test .....................   Passed    5.70 sec
       Start  9: especix_test
- 9/10 Test  #9: especix_test .....................   Passed   43.67 sec
+ 9/10 Test  #9: especix_test .....................   Passed   11.16 sec
       Start 10: especia_test
-10/10 Test #10: especia_test .....................   Passed  203.63 sec
+10/10 Test #10: especia_test .....................   Passed  106.18 sec
 
 100% tests passed, 0 tests failed out of 10
 
 Label Time Summary:
-integration    =   0.13 sec*proc (1 test)
-performance    = 265.88 sec*proc (4 tests)
-unit           =   1.18 sec*proc (5 tests)
+integration    =   1.31 sec*proc (1 test)
+performance    = 123.40 sec*proc (4 tests)
+unit           =   1.85 sec*proc (5 tests)
 
-Total Test time (real) = 267.20 sec
+Total Test time (real) = 126.57 sec
 ```
 
 Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. The integration test 6 is usually passed. You may ignore failures of performance tests 7-10. Your build does definitely not run right, however, if any of the unit tests 1-5 fails. 
