@@ -6,7 +6,7 @@ In addition, Especia uses the [Linear Algebra Package](http://www.netlib.org/lap
 
 Many compilers support [OpenMP](http://www.openmp.org) directives or C++-11 for parallel programming. Especia will automatically exploit  multiple processor cores, if feasible.
 
-# Building and installing [![Build Status](https://travis-ci.org/octoflar/especia.svg?branch=master)](https://travis-ci.org/octoflar/especia) [![codecov](https://codecov.io/gh/octoflar/especia/branch/master/graph/badge.svg?token=664S3W9UFQ)](https://codecov.io/gh/octoflar/especia)
+# Building and installing [![Build Status](https://travis-ci.org/octoflar/especia.svg?branch=master)](https://travis-ci.org/octoflar/especia)
 
 To build and test the Especia software `cd` into the project root directory and type:
 
