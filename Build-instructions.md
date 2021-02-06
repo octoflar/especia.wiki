@@ -1,6 +1,12 @@
-# Building and installing [![Build Status](https://travis-ci.org/octoflar/especia.svg?branch=master)](https://travis-ci.org/octoflar/especia)
+# Prerequisites
 
-Building this software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/wiki/C%2B%2B11). If not installed already, you may use [Homebrew](https://brew.sh) for obtaining the required developer tools. The software is tested on various variants of macOS (including Big Sur on Intel and M1 machines) and Linux.
+Building the Especia software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/wiki/C%2B%2B11). If not installed already and not available within your system's package manager, you may use [Homebrew](https://brew.sh) for obtaining the required developer tools. The software is tested on various variants of macOS (including Big Sur on Intel and M1 machines) and Linux.
+
+In addition, Especia uses the [Linear Algebra Package](http://www.netlib.org/lapack/), which may already be included with your system's frameworks (as in macOS) or a high performance numerical library (like the Intel Math Kernel Library). CMake will detect it automatically. Invoke your system's package manager (or Homebrew) to install the Linear Algebra Package, if CMake did not detect it.
+
+Many compilers support [OpenMP](http://www.openmp.org) directives or C++-11 for parallel programming. Especia will automatically exploit  multiple processor cores, if feasible.
+
+# Building and installing [![Build Status](https://travis-ci.org/octoflar/especia.svg?branch=master)](https://travis-ci.org/octoflar/especia)
 
 To build and test the Especia software `cd` into the project root directory and type:
 
@@ -67,9 +73,3 @@ Mac OS developers might want to create an [Xcode](https://developer.apple.com/xc
     cmake -G Xcode ..
  
 The Xcode project will be named `especia.xcodeproj`.
-
-# Dependencies
-
-Especia uses the [Linear Algebra Package](http://www.netlib.org/lapack/), which may already be pre-installed on your system as a shared or static library or a framework. CMake will detect it automatically. Consult your system documentation how to install and use the linear algebra library, if CMake does not detect it.
-
-Many compilers support [OpenMP](http://www.openmp.org) directives or C++-11 for parallel programming. Especia will automatically run in parallel on multiple processors, if feasible.
