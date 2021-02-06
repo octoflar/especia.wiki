@@ -1,6 +1,6 @@
 # Building and installing [![Build Status](https://travis-ci.org/octoflar/especia.svg?branch=master)](https://travis-ci.org/octoflar/especia)
 
-Building this software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/wiki/C%2B%2B11). If not installed already, you may use [homebrew](https://brew.sh) for obtaining the required developer tools. The software is tested on various variants of macOS (including Big Sur on Intel and M1 machines) and Linux.
+Building this software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/wiki/C%2B%2B11). If not installed already, you may use [Homebrew](https://brew.sh) for obtaining the required developer tools. The software is tested on various variants of macOS (including Big Sur on Intel and M1 machines) and Linux.
 
 To build and test the Especia software `cd` into the project root directory and type:
 
