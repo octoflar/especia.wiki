@@ -51,9 +51,9 @@ unit           =   2.13 sec*proc (5 tests)
 Total Test time (real) = 127.00 sec
 ```
 
-Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. The integration test 6 & 7 are usually passed. You may ignore failures of performance tests 8 - 10. Your build does definitely not run right, however, if any of the unit tests 1-5 fails. 
+Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. The integration test 6 & 7 are usually passed. You may ignore failures of performance tests 8 - 10. Your build does definitely not run right, however, if any of the unit tests 1 - 5 fails (integration and performance tests are selected end-to-end tests, each of which might yield an actual result which differs from the expected result, due to differences in hardware and software numerics).  
 
-The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Small differences in numbers are normal, however.
+The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Differences in numbers are normal and due to differences in hardware and software numerics.
 
 To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory by default. You may install them, however, to any other location by setting the `CMAKE_INSTALL_PREFIX` accordingly:
 
