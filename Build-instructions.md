@@ -1,10 +1,8 @@
 # Prerequisites
 
-Building the Especia software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/wiki/C%2B%2B11). If not installed already and not available within your system's package manager, you may use [Homebrew](https://brew.sh) for obtaining the required developer tools. The software is tested on various variants of macOS (including Big Sur on Intel and M1 machines) and Linux.
+Building the Especia software requires [CMake](https://cmake.org) and a compiler that implements the ISO/IEC 14882:2011 norm, also known as [C++11](https://en.wikipedia.org/wiki/C%2B%2B11). If not installed already and not available within your system's package manager, you may use [Homebrew](https://brew.sh) for obtaining the required developer tools. In addition, Especia uses the [Linear Algebra Package](http://www.netlib.org/lapack/), which may already be included with your system's frameworks (as in macOS) or a high performance numerical library (like the Intel Math Kernel Library). CMake will detect it automatically. Invoke your system's package manager (or Homebrew) to install the Linear Algebra Package, if CMake did not detect it.
 
-In addition, Especia uses the [Linear Algebra Package](http://www.netlib.org/lapack/), which may already be included with your system's frameworks (as in macOS) or a high performance numerical library (like the Intel Math Kernel Library). CMake will detect it automatically. Invoke your system's package manager (or Homebrew) to install the Linear Algebra Package, if CMake did not detect it.
-
-Many compilers support [OpenMP](http://www.openmp.org) directives or C++-11 for parallel programming. Especia will automatically exploit  multiple processor cores, if feasible.
+Many compilers support [OpenMP](http://www.openmp.org) directives or C++-11 for parallel programming. Especia will exploit multiple processor cores automatically. The software is tested on various variants of macOS (including Big Sur on Intel and M1 machines) and Linux. 
 
 # Building and installing [![Build Status](https://travis-ci.org/octoflar/especia.svg?branch=master)](https://travis-ci.org/octoflar/especia)
 
@@ -66,7 +64,7 @@ To uninstall Especia type:
 
     make uninstall
 
-Mac OS developers might want to create an [Xcode](https://developer.apple.com/xcode/) project. To create the Xcode project `cd` into the Especia root directory and type: 
+Developers using macOS might want to create an [Xcode](https://developer.apple.com/xcode/) project. To create the Xcode project `cd` into the Especia root directory and type: 
 
     mkdir xcode-build
     cd xcode-build
