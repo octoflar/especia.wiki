@@ -19,34 +19,34 @@ The lines printed to the console eventually read like (here ran on a [MacBook Ai
 Running tests...
 Test project Developer/github/especia/cmake-build-release
       Start  1: decompose_test
- 1/10 Test  #1: decompose_test ...................   Passed    0.46 sec
+ 1/10 Test  #1: decompose_test ...................   Passed    0.00 sec
       Start  2: integrator_test
- 2/10 Test  #2: integrator_test ..................   Passed    0.25 sec
+ 2/10 Test  #2: integrator_test ..................   Passed    0.00 sec
       Start  3: optimizer_test
- 3/10 Test  #3: optimizer_test ...................   Passed    0.83 sec
+ 3/10 Test  #3: optimizer_test ...................   Passed    0.47 sec
       Start  4: profiles_test
- 4/10 Test  #4: profiles_test ....................   Passed    0.28 sec
+ 4/10 Test  #4: profiles_test ....................   Passed    0.00 sec
       Start  5: random_test
- 5/10 Test  #5: random_test ......................   Passed    0.25 sec
+ 5/10 Test  #5: random_test ......................   Passed    0.00 sec
       Start  6: doublet_test
- 6/10 Test  #6: doublet_test .....................   Passed    1.08 sec
+ 6/10 Test  #6: doublet_test .....................   Passed    0.05 sec
       Start  7: especid_test
- 7/10 Test  #7: especid_test .....................   Passed    0.37 sec
+ 7/10 Test  #7: especid_test .....................   Passed    0.38 sec
       Start  8: especiv_test
- 8/10 Test  #8: especiv_test .....................   Passed    5.77 sec
+ 8/10 Test  #8: especiv_test .....................   Passed    5.45 sec
       Start  9: especix_test
- 9/10 Test  #9: especix_test .....................   Passed   11.14 sec
+ 9/10 Test  #9: especix_test .....................   Passed   10.82 sec
       Start 10: especia_test
-10/10 Test #10: especia_test .....................   Passed  104.79 sec
+10/10 Test #10: especia_test .....................   Passed  104.44 sec
 
 100% tests passed, 0 tests failed out of 10
 
 Label Time Summary:
-integration    =   1.46 sec*proc (2 tests)
-performance    = 121.69 sec*proc (3 tests)
-unit           =   2.06 sec*proc (5 tests)
+integration    =   0.43 sec*proc (2 tests)
+performance    = 120.72 sec*proc (3 tests)
+unit           =   0.48 sec*proc (5 tests)
 
-Total Test time (real) = 125.21 sec
+Total Test time (real) = 121.63 sec
 ```
 ```
 Running tests...
