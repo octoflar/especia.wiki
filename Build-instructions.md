@@ -13,7 +13,7 @@ To build and test the Especia software `cd` into the project root directory and 
     cmake -DCMAKE_BUILD_TYPE=Release ..
     make all test
 
-The lines printed to the console eventually read like (here ran on a [MacBook Air M1 2020](https://support.apple.com/kb/SP825) and a [Mac mini 2010](https://support.apple.com/kb/SP585) 2.4 GHz Intel Core 2 Duo):
+The lines printed to the console eventually read like (here ran on a [MacBook Air M1 2020](https://support.apple.com/kb/SP825) and a [Mac mini 2010](https://support.apple.com/kb/SP585)):
 
 ```
 Running tests...
