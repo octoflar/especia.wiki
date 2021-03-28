@@ -38,12 +38,6 @@ This redundancy is inspired by the idea of *reversible computation*. Any compute
 
 Especia is a reversible computer algorithm to proactively enable traceability of code, spectroscopic data, model defintions, and results.
 
-## Q: Why does Especia include its own Mersenne twister?
-
-The `<random>` header provides the [Mersenne twister](https://en.wikipedia.org/wiki/Mersenne_Twister) algorithm since C++11. When I started developing the code in 2000, this algorithm was not included with the norm.
-
-Since my implementation of the algorithm performs well and is fast enough, there will be little benefit, if any, in using the implementation provided with new compilers.
-
 ## Q: Why is Especia written in C++?
 
 When I started developing Especia, C++ was my favourite programming language. Today I would probably use modern Fortran because of its vector and matrix facilities. However, C++ has been a very good choice.
