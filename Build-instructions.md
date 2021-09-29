@@ -4,7 +4,7 @@ Building the Especia software requires [CMake](https://cmake.org) and a compiler
 
 Many compilers support [OpenMP](http://www.openmp.org) directives or C++-11 for parallel programming. Especia will exploit multiple processor cores automatically. The software is tested on various variants of macOS (including Big Sur on Intel and M1 machines) and Linux. 
 
-# Building and installing [![Build Status](https://travis-ci.org/octoflar/especia.svg?branch=master)](https://travis-ci.org/octoflar/especia)
+# Building and installing
 
 To build and test the Especia software `cd` into the project root directory and type:
 
