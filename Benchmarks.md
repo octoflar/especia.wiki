@@ -1,0 +1,115 @@
+# Benchmarking the tests
+
+The following paragraphs list the output of `make test` on different machines and platforms. Results are
+summarized in the table below.
+
+| Machine | Model | Operating System | Total Test Time (s) |
+|---------|-------|------------------|---------------------|
+| [MacBook Air M1](https://support.apple.com/kb/SP825)                           | 2020 | macOS      | 151 |
+| [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | macOS      | 868 |
+| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | B    | Pi OS Lite | 648 |
+
+## MacBook Air M1 2020
+
+```
+Running tests...
+Test project ~/Developer/github/especia/cmake-build-release
+      Start  1: decompose_test
+ 1/10 Test  #1: decompose_test ...................   Passed    0.16 sec
+      Start  2: integrator_test
+ 2/10 Test  #2: integrator_test ..................   Passed    0.17 sec
+      Start  3: optimizer_test
+ 3/10 Test  #3: optimizer_test ...................   Passed    0.70 sec
+      Start  4: profiles_test
+ 4/10 Test  #4: profiles_test ....................   Passed    0.18 sec
+      Start  5: random_test
+ 5/10 Test  #5: random_test ......................   Passed    0.20 sec
+      Start  6: especid_test
+ 6/10 Test  #6: especid_test .....................   Passed    1.10 sec
+      Start  7: especiv_test
+ 7/10 Test  #7: especiv_test .....................   Passed    5.69 sec
+      Start  8: especix_test
+ 8/10 Test  #8: especix_test .....................   Passed   11.11 sec
+      Start  9: especia_test
+ 9/10 Test  #9: especia_test .....................   Passed  132.83 sec
+      Start 10: doublet_test
+10/10 Test #10: doublet_test .....................   Passed    0.05 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Label Time Summary:
+property    = 150.77 sec*proc (5 tests)
+unit        =   1.41 sec*proc (5 tests)
+
+Total Test time (real) = 152.19 sec
+```
+
+## Mac mini 2010
+
+```
+Running tests...
+Test project ~/Developer/github/especia/cmake-build-release
+      Start  1: decompose_test
+ 1/10 Test  #1: decompose_test ...................   Passed    0.01 sec
+      Start  2: integrator_test
+ 2/10 Test  #2: integrator_test ..................   Passed    0.01 sec
+      Start  3: optimizer_test
+ 3/10 Test  #3: optimizer_test ...................   Passed    2.81 sec
+      Start  4: profiles_test
+ 4/10 Test  #4: profiles_test ....................   Passed    0.01 sec
+      Start  5: random_test
+ 5/10 Test  #5: random_test ......................   Passed    0.01 sec
+      Start  6: especid_test
+ 6/10 Test  #6: especid_test .....................   Passed    2.26 sec
+      Start  7: especiv_test
+ 7/10 Test  #7: especiv_test .....................   Passed  101.97 sec
+      Start  8: especix_test
+ 8/10 Test  #8: especix_test .....................   Passed  188.54 sec
+      Start  9: especia_test
+ 9/10 Test  #9: especia_test .....................   Passed  574.62 sec
+      Start 10: doublet_test
+10/10 Test #10: doublet_test .....................   Passed    0.34 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Label Time Summary:
+property    = 867.73 sec*proc (5 tests)
+unit        =   2.83 sec*proc (5 tests)
+
+Total Test time (real) = 870.57 sec
+```
+
+## Raspberry Pi 4 Model B
+
+```
+Running tests...
+Test project ~/Developer/github/especia/cmake-build-release
+      Start  1: decompose_test
+ 1/10 Test  #1: decompose_test ...................   Passed    0.05 sec
+      Start  2: integrator_test
+ 2/10 Test  #2: integrator_test ..................   Passed    0.01 sec
+      Start  3: optimizer_test
+ 3/10 Test  #3: optimizer_test ...................   Passed    0.25 sec
+      Start  4: profiles_test
+ 4/10 Test  #4: profiles_test ....................   Passed    0.01 sec
+      Start  5: random_test
+ 5/10 Test  #5: random_test ......................   Passed    0.01 sec
+      Start  6: especid_test
+ 6/10 Test  #6: especid_test .....................   Passed    1.08 sec
+      Start  7: especiv_test
+ 7/10 Test  #7: especiv_test .....................   Passed   38.80 sec
+      Start  8: especix_test
+ 8/10 Test  #8: especix_test .....................   Passed  105.70 sec
+      Start  9: especia_test
+ 9/10 Test  #9: especia_test .....................   Passed  501.53 sec
+      Start 10: doublet_test
+10/10 Test #10: doublet_test .....................   Passed    0.08 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Label Time Summary:
+property    = 647.19 sec*proc (5 tests)
+unit        =   0.33 sec*proc (5 tests)
+
+Total Test time (real) = 647.55 sec
+```
