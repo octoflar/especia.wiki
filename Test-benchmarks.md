@@ -3,11 +3,11 @@
 The following paragraphs list the output of `make test` on different machines. Results are
 summarized in the table below.
 
-| Computer | Model | Compiler | Math Library | Total Test Time (s) |
-|----------|-------|----------|--------------|---------------------|
-| [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple Clang | vecLib | 151 |
-| [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | Apple Clang | vecLib | 868 |
-| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | B    | GCC 10      | ATLAS  | 648 |
+| Computer | Model | CPU | Cores | Compiler | Math Library | Total Test Time (s) |
+|----------|-------|-----|-------|----------|--------------|---------------------|
+| [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple | 8 | Apple Clang | vecLib | 151 |
+| [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | Intel | 2 | Apple Clang | vecLib | 868 |
+| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | B    | ARM   | 4 | GCC         | ATLAS  | 648 |
 
 ## MacBook Air
 
