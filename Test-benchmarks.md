@@ -1,4 +1,4 @@
-# Test Benchmarks
+# Test benchmarks
 
 The following paragraphs list the output of `make test` on different machines and platforms. Results are
 summarized in the table below.
