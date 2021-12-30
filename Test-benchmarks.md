@@ -7,7 +7,7 @@ summarized in the table below.
 |----------|-------|-----|-------|----------|--------------|---------------------|
 | [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple | 8 | Apple Clang | vecLib | 151 |
 | [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | Intel | 2 | Apple Clang | vecLib | 868 |
-| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | B    | ARM   | 4 | GCC         | ATLAS  | 648 |
+| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | ARM   | 4 | GCC         | ATLAS  | 648 |
 | ThinkPad                                                                       | 2020 | AMD   | 8 | GCC         | MKL    | 160 |
 
 ## MacBook Air
