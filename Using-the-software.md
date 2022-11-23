@@ -138,7 +138,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <tr align="left" valign="top">
 <td>[value of cost function]</td>
 <td>Positive real</td>
-<td>The value of the cost function for a section of spectroscopic data</td>
+<td>The expected value of the cost function for a section of spectroscopic data. Used for testing only</td>
 </tr>
 <tr align="left" valign="top">
 <td>{flux file}</td>
