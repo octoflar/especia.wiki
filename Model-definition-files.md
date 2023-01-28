@@ -2,7 +2,7 @@
 
 Spectroscopic data are modelled as a superposition of certain basis profile functions, which is convoluted with the instrumental line spread function, and multiplied with a smooth background continuum modelled by a linear combination of Legendre basis polynomials. The figure below illustrates how data (red dots) and models (blue curve) typically look like.
 
-[![Evolution strategies applied to the problem of line profile decomposition in QSO spectra](https://zenodo.org/record/4587314/files/fit.gif)](https://doi.org/10.5281/zenodo.785424)
+[![Evolution strategies applied to the problem of line profile decomposition in QSO spectra](https://zenodo.org/record/4587314/files/fit.gif "Evolution strategies applied to the problem of line profile decomposition in QSO spectra (click to view the full animation)")](https://doi.org/10.5281/zenodo.785424)
 
 Especia offers three different parameterisations (termed *flavours*) to model an absorption line: the Voigt profile function, the Doppler profile function, and a Doppler profile function parameterised to infer a tenable variation of the fine-structure constant. *All basis profile functions used in a model must be of the same flavour.*
 
@@ -18,7 +18,7 @@ Voigt profile functions are required to model extragalactic and interstellar abs
 6. decadic logarithm of column number density of photon-absorbing particles (cm-2)
 7. damping constant (s-1)
 
-[![Curve of growth](https://zenodo.org/record/4587319/files/lya.gif)](https://doi.org/10.5281/zenodo.785921)
+[![Curve of growth](https://zenodo.org/record/4587319/files/lya.gif "The curve of growth")](https://doi.org/10.5281/zenodo.785921)
 
 [The curve of growth](https://doi.org/10.5281/zenodo.580342) above illustrates the dependence of the Voigt profile on the particle column number density. When no damping wings are present, i.e on the linear part of the curve of growth, the absorption is well described by a Doppler profile, which is much cheaper to calculate.
 
