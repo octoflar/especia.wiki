@@ -6,6 +6,6 @@ The rescaling is derived from the curvature of the cost function (at its minimum
 
 Though the rescaling is computed accurately, the mutation distribution's covariance matrix is an *approximation* to the inverse Hessian of the cost function at its minimum. In consequence, Especia's uncertainty estimates are approximations, too. While computed internally, the error covariance matrix of model parameters is not included with Especia's output yet.
 
-[![Covariance matrix adaption in evolution strategies](https://zenodo.org/record/4587322/files/cma.gif)](https://doi.org/10.5281/zenodo.784203)
+[![Covariance matrix adaption in evolution strategies](https://zenodo.org/record/4587322/files/cma.gif "Covariance matrix adaption in evolution strategies (click to view the full animation)")](https://doi.org/10.5281/zenodo.784203)
 
 The figure above illustrates how the initially symmetric mutation distribution of the CMA evolution strategy adapts to the elongated curvature of an objective function.
