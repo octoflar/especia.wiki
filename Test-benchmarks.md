@@ -7,7 +7,7 @@ summarized in the table below.
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
 | [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple | 8 | macOS | Apple Clang | Apple vecLib  | 130 |
 | [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | x64   | 2 | macOS | Apple Clang | Apple vecLib  | 963 |
-| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 | 4 | Pi OS | GCC         | ATLAS         | 763 |
+| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 | 4 | Pi OS | GCC         | ATLAS         | 760 |
 | Virtual machine                                                                | -    | x64   | 8 | Linux | Clang       | Intel MKL     | 262 |
 
 ## MacBook Air
@@ -81,32 +81,33 @@ Total Test time (real) = 963.21 sec
 ```
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
+Test project /home/pi/Developer/github/especia/cmake-build-release
     Start 1: decompose_test
 1/9 Test #1: decompose_test ...................   Passed    0.01 sec
     Start 2: integrator_test
 2/9 Test #2: integrator_test ..................   Passed    0.01 sec
     Start 3: optimizer_test
-3/9 Test #3: optimizer_test ...................   Passed    0.20 sec
+3/9 Test #3: optimizer_test ...................   Passed    0.21 sec
     Start 4: profiles_test
 4/9 Test #4: profiles_test ....................   Passed    0.01 sec
     Start 5: random_test
-5/9 Test #5: random_test ......................   Passed    0.00 sec
+5/9 Test #5: random_test ......................   Passed    0.01 sec
     Start 6: curcuma_test
-6/9 Test #6: curcuma_test .....................   Passed    1.01 sec
+6/9 Test #6: curcuma_test .....................   Passed    1.02 sec
     Start 7: oregano_test
-7/9 Test #7: oregano_test .....................   Passed   30.08 sec
+7/9 Test #7: oregano_test .....................   Passed   30.05 sec
     Start 8: pimiento_test
-8/9 Test #8: pimiento_test ....................   Passed   88.76 sec
+8/9 Test #8: pimiento_test ....................   Passed   88.35 sec
     Start 9: azafran_test
-9/9 Test #9: azafran_test .....................   Passed  643.07 sec
+9/9 Test #9: azafran_test .....................   Passed  639.89 sec
 
 100% tests passed, 0 tests failed out of 9
 
 Label Time Summary:
-flavour    = 762.91 sec*proc (4 tests)
-unit       =   0.23 sec*proc (5 tests)
+flavour    = 759.30 sec*proc (4 tests)
+unit       =   0.25 sec*proc (5 tests)
 
-Total Test time (real) = 763.16 sec
+Total Test time (real) = 759.60 sec
 ```
 
 ## Virtual machine
