@@ -12,19 +12,19 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <th>Purpose</th>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especia</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
+<td><strong>azafran</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a many-multiplet inversion</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especid</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
+<td><strong>curcuma</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a Doppler profile inversion</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especiv</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
+<td><strong>oregano</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a Voigt profile inversion (pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>especix</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
+<td><strong>pimiento</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a Voigt profile inversion (extended pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">

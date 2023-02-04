@@ -18,37 +18,35 @@ The lines printed to the console eventually read like:
 ```
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
-      Start  1: decompose_test
- 1/10 Test  #1: decompose_test ...................   Passed    0.16 sec
-      Start  2: integrator_test
- 2/10 Test  #2: integrator_test ..................   Passed    0.17 sec
-      Start  3: optimizer_test
- 3/10 Test  #3: optimizer_test ...................   Passed    0.70 sec
-      Start  4: profiles_test
- 4/10 Test  #4: profiles_test ....................   Passed    0.18 sec
-      Start  5: random_test
- 5/10 Test  #5: random_test ......................   Passed    0.20 sec
-      Start  6: especid_test
- 6/10 Test  #6: especid_test .....................   Passed    1.10 sec
-      Start  7: especiv_test
- 7/10 Test  #7: especiv_test .....................   Passed    5.69 sec
-      Start  8: especix_test
- 8/10 Test  #8: especix_test .....................   Passed   11.11 sec
-      Start  9: especia_test
- 9/10 Test  #9: especia_test .....................   Passed  132.83 sec
-      Start 10: doublet_test
-10/10 Test #10: doublet_test .....................   Passed    0.05 sec
+    Start 1: decompose_test
+1/9 Test #1: decompose_test ...................   Passed    0.00 sec
+    Start 2: integrator_test
+2/9 Test #2: integrator_test ..................   Passed    0.00 sec
+    Start 3: optimizer_test
+3/9 Test #3: optimizer_test ...................   Passed    0.55 sec
+    Start 4: profiles_test
+4/9 Test #4: profiles_test ....................   Passed    0.00 sec
+    Start 5: random_test
+5/9 Test #5: random_test ......................   Passed    0.00 sec
+    Start 6: curcuma_test
+6/9 Test #6: curcuma_test .....................   Passed    0.39 sec
+    Start 7: oregano_test
+7/9 Test #7: oregano_test .....................   Passed    5.30 sec
+    Start 8: pimiento_test
+8/9 Test #8: pimiento_test ....................   Passed   11.43 sec
+    Start 9: azafran_test
+9/9 Test #9: azafran_test .....................   Passed  112.58 sec
 
-100% tests passed, 0 tests failed out of 10
+100% tests passed, 0 tests failed out of 9
 
 Label Time Summary:
-property    = 150.77 sec*proc (5 tests)
-unit        =   1.41 sec*proc (5 tests)
+flavour    = 129.71 sec*proc (4 tests)
+unit       =   0.56 sec*proc (5 tests)
 
-Total Test time (real) = 152.19 sec
+Total Test time (real) = 130.27 sec
 ```
 
-Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. The property test 6 is usually passed. You may ignore failures of property tests 7 - 10. Your build does definitely not run right, however, if any of the unit tests 1 - 5 fails. Property tests constitute selected end-to-end tests, each of which might yield an actual result which differs from my reference result, due to subtle differences in computer hardware and compiler software.  
+Test failures can occur because computer architectures, libraries, and software compilers can differ in optimisation and numerics. The flavour test 6 is usually passed. You may ignore failures of flavour tests 7 - 9. Your build does definitely not run right, however, if any of the unit tests 1 - 5 fails. Flavour tests constitute selected end-to-end tests, each of which might yield an actual result which differs from my reference result, due to subtle differences in computer hardware and compiler software.  
 
 The `make test` command produces several HTML result files. You might want to compare them with the reference result files in the `resources` folder of the build directory. Differences in numbers are normal, however, due to differences in computer numerics.
 
