@@ -7,7 +7,7 @@ summarized in the table below.
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
 | [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple | 8 | macOS | Apple Clang | Apple vecLib    | 151 |
 | [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | x64   | 2 | macOS | Apple Clang | Apple vecLib    | 868 |
-| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 | 4 | Pi OS | GCC         | ATLAS         | 648 |
+| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 | 4 | Pi OS | GCC         | ATLAS         | 564 |
 | ThinkPad                                                                       | 2020 | x64   | 8 | Linux | GCC         | Intel MKL     | 160 |
 
 ## MacBook Air
@@ -86,33 +86,33 @@ Total Test time (real) = 870.57 sec
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
       Start  1: decompose_test
- 1/10 Test  #1: decompose_test ...................   Passed    0.05 sec
+ 1/10 Test  #1: decompose_test ...................   Passed    0.01 sec
       Start  2: integrator_test
  2/10 Test  #2: integrator_test ..................   Passed    0.01 sec
       Start  3: optimizer_test
- 3/10 Test  #3: optimizer_test ...................   Passed    0.25 sec
+ 3/10 Test  #3: optimizer_test ...................   Passed    0.21 sec
       Start  4: profiles_test
  4/10 Test  #4: profiles_test ....................   Passed    0.01 sec
       Start  5: random_test
- 5/10 Test  #5: random_test ......................   Passed    0.01 sec
+ 5/10 Test  #5: random_test ......................   Passed    0.00 sec
       Start  6: especid_test
- 6/10 Test  #6: especid_test .....................   Passed    1.08 sec
+ 6/10 Test  #6: especid_test .....................   Passed    1.04 sec
       Start  7: especiv_test
- 7/10 Test  #7: especiv_test .....................   Passed   38.80 sec
+ 7/10 Test  #7: especiv_test .....................   Passed   30.02 sec
       Start  8: especix_test
- 8/10 Test  #8: especix_test .....................   Passed  105.70 sec
+ 8/10 Test  #8: especix_test .....................   Passed   88.53 sec
       Start  9: especia_test
- 9/10 Test  #9: especia_test .....................   Passed  501.53 sec
+ 9/10 Test  #9: especia_test .....................   Passed  444.42 sec
       Start 10: doublet_test
-10/10 Test #10: doublet_test .....................   Passed    0.08 sec
+10/10 Test #10: doublet_test .....................   Passed    0.07 sec
 
 100% tests passed, 0 tests failed out of 10
 
 Label Time Summary:
-property    = 647.19 sec*proc (5 tests)
-unit        =   0.33 sec*proc (5 tests)
+property    = 564.08 sec*proc (5 tests)
+unit        =   0.24 sec*proc (5 tests)
 
-Total Test time (real) = 647.55 sec
+Total Test time (real) = 564.34 sec
 ```
 
 ## ThinkPad
