@@ -21,27 +21,27 @@ Test project ~/Developer/github/especia/cmake-build-release
     Start 2: integrator_test
 2/9 Test #2: integrator_test ..................   Passed    0.00 sec
     Start 3: optimizer_test
-3/9 Test #3: optimizer_test ...................   Passed    0.55 sec
+3/9 Test #3: optimizer_test ...................   Passed    0.54 sec
     Start 4: profiles_test
 4/9 Test #4: profiles_test ....................   Passed    0.00 sec
     Start 5: random_test
 5/9 Test #5: random_test ......................   Passed    0.00 sec
     Start 6: curcuma_test
-6/9 Test #6: curcuma_test .....................   Passed    0.39 sec
+6/9 Test #6: curcuma_test .....................   Passed    0.38 sec
     Start 7: oregano_test
-7/9 Test #7: oregano_test .....................   Passed    5.30 sec
+7/9 Test #7: oregano_test .....................   Passed    5.26 sec
     Start 8: pimiento_test
-8/9 Test #8: pimiento_test ....................   Passed   11.43 sec
+8/9 Test #8: pimiento_test ....................   Passed   12.14 sec
     Start 9: azafran_test
-9/9 Test #9: azafran_test .....................   Passed  112.58 sec
+9/9 Test #9: azafran_test .....................   Passed  111.99 sec
 
 100% tests passed, 0 tests failed out of 9
 
 Label Time Summary:
-flavour    = 129.71 sec*proc (4 tests)
-unit       =   0.56 sec*proc (5 tests)
+flavour    = 129.77 sec*proc (4 tests)
+unit       =   0.55 sec*proc (5 tests)
 
-Total Test time (real) = 130.27 sec
+Total Test time (real) = 130.32 sec
 ```
 
 ## Mac mini
