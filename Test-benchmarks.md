@@ -5,7 +5,7 @@ summarized in the table below.
 
 | Computer | Model | CPU | Cores | OS | Compiler | Math library | Total test time (s) |
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
-| [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple | 8 | macOS | Apple Clang | Apple vecLib  | 130 |
+| [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple | 8 | macOS | Apple Clang | Apple vecLib  | 124 |
 | [Mac Studio](https://support.apple.com/kb/SP865)                              | 2022 | Apple | 10 | macOS | Apple Clang | Apple vecLib  | 92 |
 | [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | x64   | 2 | macOS | Apple Clang | Apple vecLib  | 935 |
 | [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 | 4 | Pi OS | Clang       | LAPACK        | 550 |
@@ -18,31 +18,31 @@ summarized in the table below.
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
     Start 1: decompose_test
-1/9 Test #1: decompose_test ...................   Passed    0.00 sec
+1/9 Test #1: decompose_test ...................   Passed    0.02 sec
     Start 2: integrator_test
-2/9 Test #2: integrator_test ..................   Passed    0.00 sec
+2/9 Test #2: integrator_test ..................   Passed    0.02 sec
     Start 3: optimizer_test
 3/9 Test #3: optimizer_test ...................   Passed    0.54 sec
     Start 4: profiles_test
-4/9 Test #4: profiles_test ....................   Passed    0.00 sec
+4/9 Test #4: profiles_test ....................   Passed    0.02 sec
     Start 5: random_test
-5/9 Test #5: random_test ......................   Passed    0.00 sec
+5/9 Test #5: random_test ......................   Passed    0.01 sec
     Start 6: curcuma_test
 6/9 Test #6: curcuma_test .....................   Passed    0.38 sec
     Start 7: oregano_test
-7/9 Test #7: oregano_test .....................   Passed    5.26 sec
+7/9 Test #7: oregano_test .....................   Passed    5.18 sec
     Start 8: pimiento_test
-8/9 Test #8: pimiento_test ....................   Passed   12.14 sec
+8/9 Test #8: pimiento_test ....................   Passed   11.76 sec
     Start 9: azafran_test
-9/9 Test #9: azafran_test .....................   Passed  111.99 sec
+9/9 Test #9: azafran_test .....................   Passed  105.82 sec
 
 100% tests passed, 0 tests failed out of 9
 
 Label Time Summary:
-flavour    = 129.77 sec*proc (4 tests)
-unit       =   0.55 sec*proc (5 tests)
+flavour    = 123.13 sec*proc (4 tests)
+unit       =   0.61 sec*proc (5 tests)
 
-Total Test time (real) = 130.32 sec
+Total Test time (real) = 123.75 sec
 ```
 
 ## Mac Studio
