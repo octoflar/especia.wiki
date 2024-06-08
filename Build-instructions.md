@@ -32,8 +32,8 @@ Test project ~/Developer/github/especia/cmake-build-release
 6/9 Test #6: curcuma_test .....................   Passed    0.39 sec
     Start 7: oregano_test
 7/9 Test #7: oregano_test .....................   Passed    5.30 sec
-    Start 8: pimiento_test
-8/9 Test #8: pimiento_test ....................   Passed   11.43 sec
+    Start 8: mascada_test
+8/9 Test #8: mascada_test .....................   Passed   11.43 sec
     Start 9: azafran_test
 9/9 Test #9: azafran_test .....................   Passed  112.58 sec
 
