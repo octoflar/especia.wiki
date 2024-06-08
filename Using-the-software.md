@@ -24,7 +24,7 @@ A summary of commands is listed in the tables below, where _{argument}_ denotes 
 <td>Perform a Voigt profile inversion (pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
-<td><strong>pimiento</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
+<td><strong>mascada</strong> {parameters} &lt; {model file} [&gt; {result file}]</td>
 <td>Perform a Voigt profile inversion (extended pseudo-Voigt approximation)</td>
 </tr>
 <tr align="left" valign="top">
