@@ -32,7 +32,7 @@ Test project ~/Developer/github/especia/cmake-build-release
     Start 7: oregano_test
 7/9 Test #7: oregano_test .....................   Passed    5.18 sec
     Start 8: mascada_test
-8/9 Test #8: mascada_test ....................   Passed   11.76 sec
+8/9 Test #8: mascada_test .....................   Passed   11.76 sec
     Start 9: azafran_test
 9/9 Test #9: azafran_test .....................   Passed  105.82 sec
 
@@ -65,7 +65,7 @@ Test project ~/Developer/especia/cmake-build-release
     Start 7: oregano_test
 7/9 Test #7: oregano_test .....................   Passed    3.67 sec
     Start 8: mascada_test
-8/9 Test #8: mascada_test ....................   Passed    7.67 sec
+8/9 Test #8: mascada_test .....................   Passed    7.67 sec
     Start 9: azafran_test
 9/9 Test #9: azafran_test .....................   Passed   79.92 sec
 
@@ -98,7 +98,7 @@ Test project ~/Developer/github/especia/cmake-build-release
     Start 7: oregano_test
 7/9 Test #7: oregano_test .....................   Passed   10.97 sec
     Start 8: mascada_test
-8/9 Test #8: mascada_test ....................   Passed   25.92 sec
+8/9 Test #8: mascada_test .....................   Passed   25.92 sec
     Start 9: azafran_test
 9/9 Test #9: azafran_test .....................   Passed  191.66 sec
 
