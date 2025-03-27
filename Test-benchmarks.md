@@ -5,7 +5,8 @@ summarized in the table below.
 
 | Computer | Model | CPU | Cores | OS | Compiler | Math library | Total test time (s) |
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
-| [MacBook Air](https://support.apple.com/122209)                                | 2024 | Apple |  8 | macOS | Apple Clang | Apple | [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple |  8 | macOS | Apple Clang | Apple vecLib  | 106 |
+| [MacBook Air](https://support.apple.com/122209)                                | 2024 | Apple |  8 | macOS | Apple Clang | Apple vecLib  | 106 |
+| [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple |  8 | macOS | Apple Clang | Apple vecLib  | 124 |
 | [Mac Studio](https://support.apple.com/kb/SP865)                               | 2022 | Apple | 10 | macOS | Apple Clang | Apple vecLib  | 92 |
 | [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | x64   |  2 | macOS | Apple Clang | Apple vecLib  | 950 |
 | [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 |  4 | Pi OS | Clang       | LAPACK        | 546 |
