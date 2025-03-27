@@ -5,108 +5,45 @@ summarized in the table below.
 
 | Computer | Model | CPU | Cores | OS | Compiler | Math library | Total test time (s) |
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
-| [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple |  8 | macOS | Apple Clang | Apple vecLib  | 124 |
+| [MacBook Air](https://support.apple.com/122209)                                | 2024 | Apple |  8 | macOS | Apple Clang | Apple | [MacBook Air](https://support.apple.com/kb/SP825)                              | 2020 | Apple |  8 | macOS | Apple Clang | Apple vecLib  | 106 |
 | [Mac Studio](https://support.apple.com/kb/SP865)                               | 2022 | Apple | 10 | macOS | Apple Clang | Apple vecLib  | 92 |
 | [Mac mini](https://support.apple.com/kb/SP585)                                 | 2010 | x64   |  2 | macOS | Apple Clang | Apple vecLib  | 950 |
 | [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 |  4 | Pi OS | Clang       | LAPACK        | 546 |
 | ThinkPad                                                                       | 2020 | x64   |  8 | Linux | Clang       | Intel MKL     | 229 |
 | Virtual machine                                                                | -    | x64   |  8 | Linux | Clang       | Intel MKL     | 189 |
 
-## MacBook Air
+## MacBook Air (2024)
 
 ```
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
-    Start 1: decompose_test
-1/9 Test #1: decompose_test ...................   Passed    0.02 sec
-    Start 2: integrator_test
-2/9 Test #2: integrator_test ..................   Passed    0.02 sec
-    Start 3: optimizer_test
-3/9 Test #3: optimizer_test ...................   Passed    0.54 sec
-    Start 4: profiles_test
-4/9 Test #4: profiles_test ....................   Passed    0.02 sec
-    Start 5: random_test
-5/9 Test #5: random_test ......................   Passed    0.01 sec
-    Start 6: curcuma_test
-6/9 Test #6: curcuma_test .....................   Passed    0.38 sec
-    Start 7: oregano_test
-7/9 Test #7: oregano_test .....................   Passed    5.18 sec
-    Start 8: mascada_test
-8/9 Test #8: mascada_test .....................   Passed   11.76 sec
-    Start 9: azafran_test
-9/9 Test #9: azafran_test .....................   Passed  105.82 sec
+      Start  1: decompose_test
+ 1/10 Test  #1: decompose_test ...................   Passed    0.00 sec
+      Start  2: integrator_test
+ 2/10 Test  #2: integrator_test ..................   Passed    0.00 sec
+      Start  3: optimizer_test
+ 3/10 Test  #3: optimizer_test ...................   Passed    0.40 sec
+      Start  4: profiles_test
+ 4/10 Test  #4: profiles_test ....................   Passed    0.00 sec
+      Start  5: random_test
+ 5/10 Test  #5: random_test ......................   Passed    0.00 sec
+      Start  6: curcuma_test
+ 6/10 Test  #6: curcuma_test .....................   Passed    0.22 sec
+      Start  7: oregano_test
+ 7/10 Test  #7: oregano_test .....................   Passed    2.67 sec
+      Start  8: mascada_test
+ 8/10 Test  #8: mascada_test .....................   Passed    5.53 sec
+      Start  9: azafran_test
+ 9/10 Test  #9: azafran_test .....................   Passed   97.47 sec
+      Start 10: doublet_test
+10/10 Test #10: doublet_test .....................   Passed    0.05 sec
 
-100% tests passed, 0 tests failed out of 9
-
-Label Time Summary:
-flavour    = 123.13 sec*proc (4 tests)
-unit       =   0.61 sec*proc (5 tests)
-
-Total Test time (real) = 123.75 sec
-```
-
-## Mac Studio
-
-```
-Running tests...
-Test project ~/Developer/especia/cmake-build-release
-    Start 1: decompose_test
-1/9 Test #1: decompose_test ...................   Passed    0.02 sec
-    Start 2: integrator_test
-2/9 Test #2: integrator_test ..................   Passed    0.01 sec
-    Start 3: optimizer_test
-3/9 Test #3: optimizer_test ...................   Passed    0.57 sec
-    Start 4: profiles_test
-4/9 Test #4: profiles_test ....................   Passed    0.02 sec
-    Start 5: random_test
-5/9 Test #5: random_test ......................   Passed    0.01 sec
-    Start 6: curcuma_test
-6/9 Test #6: curcuma_test .....................   Passed    0.33 sec
-    Start 7: oregano_test
-7/9 Test #7: oregano_test .....................   Passed    3.67 sec
-    Start 8: mascada_test
-8/9 Test #8: mascada_test .....................   Passed    7.67 sec
-    Start 9: azafran_test
-9/9 Test #9: azafran_test .....................   Passed   79.92 sec
-
-100% tests passed, 0 tests failed out of 9
+100% tests passed, 0 tests failed out of 10
 
 Label Time Summary:
-flavour    =  91.60 sec*proc (4 tests)
-unit       =   0.64 sec*proc (5 tests)
+feature    =   0.05 sec*proc (1 test)
+flavour    = 105.88 sec*proc (4 tests)
+unit       =   0.41 sec*proc (5 tests)
 
-Total Test time (real) =  92.24 sec
-```
-
-## ThinkPad
-
-```
-Running tests...
-Test project ~/Developer/github/especia/cmake-build-release
-    Start 1: decompose_test
-1/9 Test #1: decompose_test ...................   Passed    0.07 sec
-    Start 2: integrator_test
-2/9 Test #2: integrator_test ..................   Passed    0.01 sec
-    Start 3: optimizer_test
-3/9 Test #3: optimizer_test ...................   Passed    0.12 sec
-    Start 4: profiles_test
-4/9 Test #4: profiles_test ....................   Passed    0.01 sec
-    Start 5: random_test
-5/9 Test #5: random_test ......................   Passed    0.00 sec
-    Start 6: curcuma_test
-6/9 Test #6: curcuma_test .....................   Passed    0.36 sec
-    Start 7: oregano_test
-7/9 Test #7: oregano_test .....................   Passed   10.97 sec
-    Start 8: mascada_test
-8/9 Test #8: mascada_test .....................   Passed   25.92 sec
-    Start 9: azafran_test
-9/9 Test #9: azafran_test .....................   Passed  191.66 sec
-
-100% tests passed, 0 tests failed out of 9
-
-Label Time Summary:
-flavour    = 228.92 sec*proc (4 tests)
-unit       =   0.21 sec*proc (5 tests)
-
-Total Test time (real) = 229.14 sec
+Total Test time (real) = 106.35 sec
 ```
