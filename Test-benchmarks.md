@@ -5,13 +5,13 @@ summarized in the table below.
 
 | Computer | Model | CPU | Cores | OS | Compiler | Math library | Total test time (s) |
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
-| [MacBook Air](https://support.apple.com/122209)                                | 2024 | Apple |  8 | macOS | Apple Clang | Apple vecLib  | 106 |
-| [Mac Studio](https://support.apple.com/kb/SP865)                               | 2022 | Apple | 10 | macOS | Apple Clang | Apple vecLib  | 151 |
+| [MacBook Air](https://support.apple.com/122209)                                | 2025 | M4    |  8 | macOS | Apple Clang | Apple vecLib  | 106 |
+| [Mac Studio](https://support.apple.com/kb/SP865)                               | 2022 | M1    | 10 | macOS | Apple Clang | Apple vecLib  | 151 |
 | [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 |  4 | Pi OS | Clang       | LAPACK        | 546 |
 | ThinkPad                                                                       | 2020 | x64   |  8 | Linux | GNU         | Intel MKL     | 335 |
 | Virtual machine                                                                | -    | x64   |  8 | Linux | GNU         | Intel MKL     | 249 |
 
-## MacBook Air (2024)
+## MacBook Air (2025)
 ```
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
