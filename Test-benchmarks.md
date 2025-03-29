@@ -7,7 +7,7 @@ summarized in the table below.
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
 | [MacBook Air](https://support.apple.com/122209)                                | 2025 | Apple M4 | 10 | macOS | Apple Clang | Apple vecLib  | 106 |
 | [Mac Studio](https://support.apple.com/kb/SP865)                               | 2022 | Apple M1 | 10 | macOS | Apple Clang | Apple vecLib  | 151 |
-| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2020 | ARM v8   |  4 | Pi OS | GNU         | Arm PL      | 704 |
+| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2020 | ARM v8   |  4 | Pi OS | GCC         | Arm PL      | 704 |
 
 ## MacBook Air (2025)
 ```
