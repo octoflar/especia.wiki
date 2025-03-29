@@ -7,7 +7,6 @@ summarized in the table below.
 |:-------- |:----- |:--- |:----- |:-- |:-------- |:------------ | -------------------:|
 | [MacBook Air](https://support.apple.com/122209)                                | 2025 | M4    | 10 | macOS | Apple Clang | Apple vecLib  | 106 |
 | [Mac Studio](https://support.apple.com/kb/SP865)                               | 2022 | M1    | 10 | macOS | Apple Clang | Apple vecLib  | 151 |
-| [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | 2021 | arm64 |  4 | Pi OS | Clang       | LAPACK        | 546 |
 | ThinkPad                                                                       | 2020 | x64   |  8 | Linux | GNU         | Intel MKL     | 335 |
 | Virtual machine                                                                | -    | x64   |  8 | Linux | GNU         | Intel MKL     | 249 |
 
@@ -86,25 +85,25 @@ Total Test time (real) = 151.15 sec
 ```
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
-     Start  1: decompose_test
-1/10 Test  #1: decompose_test ...................   Passed    0.05 sec
-     Start  2: integrator_test
-2/10 Test  #2: integrator_test ..................   Passed    0.00 sec
-     Start  3: optimizer_test
-3/10 Test  #3: optimizer_test ...................   Passed    2.59 sec
-     Start  4: profiles_test
-4/10 Test  #4: profiles_test ....................   Passed    0.00 sec
-     Start  5: random_test
-5/10 Test  #5: random_test ......................   Passed    0.00 sec
-     Start  6: curcuma_test
-6/10 Test  #6: curcuma_test .....................   Passed    0.71 sec
-     Start  7: oregano_test
-7/10 Test  #7: oregano_test .....................   Passed   18.44 sec
-     Start  8: mascada_test
-8/10 Test  #8: mascada_test .....................   Passed   36.85 sec
-     Start  9: azafran_test
-9/10 Test  #9: azafran_test .....................   Passed  275.87 sec
-     Start 10: doublet_test
+      Start  1: decompose_test
+ 1/10 Test  #1: decompose_test ...................   Passed    0.05 sec
+      Start  2: integrator_test
+ 2/10 Test  #2: integrator_test ..................   Passed    0.00 sec
+      Start  3: optimizer_test
+ 3/10 Test  #3: optimizer_test ...................   Passed    2.59 sec
+      Start  4: profiles_test
+ 4/10 Test  #4: profiles_test ....................   Passed    0.00 sec
+      Start  5: random_test
+ 5/10 Test  #5: random_test ......................   Passed    0.00 sec
+      Start  6: curcuma_test
+ 6/10 Test  #6: curcuma_test .....................   Passed    0.71 sec
+      Start  7: oregano_test
+ 7/10 Test  #7: oregano_test .....................   Passed   18.44 sec
+      Start  8: mascada_test
+ 8/10 Test  #8: mascada_test .....................   Passed   36.85 sec
+      Start  9: azafran_test
+ 9/10 Test  #9: azafran_test .....................   Passed  275.87 sec
+      Start 10: doublet_test
 10/10 Test #10: doublet_test .....................   Passed    0.19 sec
 
 100% tests passed, 0 tests failed out of 10
@@ -121,25 +120,25 @@ Total Test time (real) = 334.73 sec
 ```
 Running tests...
 Test project ~/Developer/github/especia/cmake-build-release
-     Start  1: decompose_test
-1/10 Test  #1: decompose_test ...................   Passed    0.02 sec
-     Start  2: integrator_test
-2/10 Test  #2: integrator_test ..................   Passed    0.00 sec
-     Start  3: optimizer_test
-3/10 Test  #3: optimizer_test ...................   Passed    2.86 sec
-     Start  4: profiles_test
-4/10 Test  #4: profiles_test ....................   Passed    0.00 sec
-     Start  5: random_test
-5/10 Test  #5: random_test ......................   Passed    0.00 sec
-     Start  6: curcuma_test
-6/10 Test  #6: curcuma_test .....................   Passed    0.81 sec
-     Start  7: oregano_test
-7/10 Test  #7: oregano_test .....................   Passed   13.70 sec
-     Start  8: mascada_test
-8/10 Test  #8: mascada_test .....................   Passed   25.84 sec
-     Start  9: azafran_test
-9/10 Test  #9: azafran_test .....................   Passed  204.99 sec
-     Start 10: doublet_test
+      Start  1: decompose_test
+ 1/10 Test  #1: decompose_test ...................   Passed    0.02 sec
+      Start  2: integrator_test
+ 2/10 Test  #2: integrator_test ..................   Passed    0.00 sec
+      Start  3: optimizer_test
+ 3/10 Test  #3: optimizer_test ...................   Passed    2.86 sec
+      Start  4: profiles_test
+ 4/10 Test  #4: profiles_test ....................   Passed    0.00 sec
+      Start  5: random_test
+ 5/10 Test  #5: random_test ......................   Passed    0.00 sec
+      Start  6: curcuma_test
+ 6/10 Test  #6: curcuma_test .....................   Passed    0.81 sec
+      Start  7: oregano_test
+ 7/10 Test  #7: oregano_test .....................   Passed   13.70 sec
+      Start  8: mascada_test
+ 8/10 Test  #8: mascada_test .....................   Passed   25.84 sec
+      Start  9: azafran_test
+ 9/10 Test  #9: azafran_test .....................   Passed  204.99 sec
+      Start 10: doublet_test
 10/10 Test #10: doublet_test .....................   Passed    0.33 sec
 
 100% tests passed, 0 tests failed out of 10
