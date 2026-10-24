@@ -37,6 +37,22 @@ unit    =   0.75 sec*proc (5 tests)
 Total Test time (real) =   0.76 sec
 ```
 
+To run the functional tests type:
+
+    make functionaltests
+
+Functional tests constitute scientific cases. Due to the random nature of Especia, a test run may not find the global minimum. Eventually, if each test run converged at the global minimum, the final test lines printed to the console will read like:
+
+```
+100% tests passed out of 5
+
+Label Time Summary:
+functional    =  68.98 sec*proc (5 tests)
+
+Total Test time (real) =  68.98 sec
+Built target functionaltests
+```
+
 To complete the build and install process type `make install`. All executable files will be copied to your `$HOME/bin` directory by default. You may install them, however, to any other location by setting the `CMAKE_INSTALL_PREFIX` accordingly:
 
     mkdir cmake-build-release
