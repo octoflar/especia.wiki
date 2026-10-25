@@ -1,6 +1,6 @@
 # Test benchmarks
 
-The following paragraphs list the output of `make test` on different machines. Results are
+The following paragraphs list the output of `ctest -C Release` on different machines. Results are
 summarized in the table below.
 
 | Computer | Model | CPU | Cores | OS | Compiler | Math library | Total test time (s) |
